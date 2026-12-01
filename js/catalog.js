@@ -34,8 +34,8 @@ window.PRODUCTS = [
     },
     price: { USD: 2.99, INR: 99 },
     oldPrice: { USD: 7.99, INR: 299 },
-    cover: "assets/cover-mega.svg",
-    banner: "assets/cover-mega.svg",
+    cover: "assets/products/10000-coloring-mega-bundle.png",
+    banner: "assets/products/10000-coloring-mega-bundle.png",
     hook: {
       en: "10,000+ A4 printable coloring pages for both kids and adults—animals, dinosaurs, vehicles, mandalas, flowers, and giftable themes.",
       es: "Más de 10,000 páginas A4 para colorear para niños y adultos—animales, dinosaurios, vehículos, mandalas y flores."
@@ -78,8 +78,8 @@ window.PRODUCTS = [
     },
     price: { USD: 2.99, INR: 99 },
     oldPrice: { USD: 9.99, INR: 399 },
-    cover: "assets/cover-preschool.svg",
-    banner: "assets/cover-preschool.svg",
+    cover: "assets/products/400-kids-learning-activities.jpg",
+    banner: "assets/products/400-kids-learning-activities.jpg",
     hook: {
       en: "400+ engaging preschool and kindergarten learning activities covering early math, matching, sorting, and fine-motor play on A4 paper.",
       es: "Más de 400 actividades de preescolar que cubren matemáticas iniciales, emparejamiento y motricidad fina en papel A4."
@@ -122,8 +122,8 @@ window.PRODUCTS = [
     },
     price: { USD: 2.99, INR: 99 },
     oldPrice: { USD: 9.99, INR: 399 },
-    cover: "assets/cover-animals.svg",
-    banner: "assets/cover-animals.svg",
+    cover: "assets/products/kids-educational-printables-bundle.png",
+    banner: "assets/products/kids-educational-printables-bundle.png",
     hook: {
       en: "An all-in-one educational printables bundle packed with worksheets, coloring pages, and interactive busy book cutouts.",
       es: "Un paquete educativo completo con fichas, páginas para colorear y actividades interactivas tipo Busy Book."
@@ -166,8 +166,8 @@ window.PRODUCTS = [
     },
     price: { USD: 2.99, INR: 99 },
     oldPrice: { USD: 11.99, INR: 499 },
-    cover: "assets/cover-mega.svg",
-    banner: "assets/cover-mega.svg",
+    cover: "assets/products/kids-activities-mega-bundle.jpg",
+    banner: "assets/products/kids-activities-mega-bundle.jpg",
     hook: {
       en: "Complete homeschool & preschool learning pack combining ABCs, early math, tracing, and coloring pages in instant A4 PDFs.",
       es: "Pack completo de preescolar y educación en casa con ABC, matemáticas, trazos y dibujos para colorear en A4."
@@ -210,8 +210,8 @@ window.PRODUCTS = [
     },
     price: { USD: 2.99, INR: 99 },
     oldPrice: { USD: 11.99, INR: 499 },
-    cover: "assets/cover-abc.svg",
-    banner: "assets/cover-abc.svg",
+    cover: "assets/products/printable-phonics-workbook.jpg",
+    banner: "assets/products/printable-phonics-workbook.jpg",
     hook: {
       en: "Step-by-step phonics workbook covering CVC words, sight words, and consonant blends—built to help early readers gain confidence.",
       es: "Cuaderno paso a paso de fonética en inglés con palabras CVC, sight words y mezclas para primeros lectores."
@@ -254,8 +254,8 @@ window.PRODUCTS = [
     },
     price: { USD: 2.99, INR: 99 },
     oldPrice: { USD: 7.99, INR: 299 },
-    cover: "assets/cover-numbers.svg",
-    banner: "assets/cover-numbers.svg",
+    cover: "assets/products/preschool-kindergarten-600-pages.jpg",
+    banner: "assets/products/preschool-kindergarten-600-pages.jpg",
     hook: {
       en: "Over 600 A4 pages of tracing, alphabet practice, early math, dot marker sheets, and fine-motor skill builders.",
       es: "Más de 600 páginas A4 de trazos, abecedario, matemáticas iniciales, marcadores de puntos y motricidad fina."
@@ -298,8 +298,8 @@ window.PRODUCTS = [
     },
     price: { USD: 2.99, INR: 99 },
     oldPrice: { USD: 7.99, INR: 299 },
-    cover: "assets/hero-worksheets.svg",
-    banner: "assets/hero-worksheets.svg",
+    cover: "assets/products/500-tracing-worksheets.jpg",
+    banner: "assets/products/500-tracing-worksheets.jpg",
     hook: {
       en: "500+ pre-writing line tracing, curve, shape, letter, and number tracing worksheets to build confident pencil control.",
       es: "Más de 500 hojas de trazos de líneas, curvas, formas, letras y números para mejorar el control del lápiz."
@@ -342,8 +342,8 @@ window.PRODUCTS = [
     },
     price: { USD: 2.99, INR: 99 },
     oldPrice: { USD: 6.99, INR: 249 },
-    cover: "assets/cover-ispy.svg",
-    banner: "assets/cover-ispy.svg",
+    cover: "assets/products/printable-matching-50.jpg",
+    banner: "assets/products/printable-matching-50.jpg",
     hook: {
       en: "50 playful shadow-matching, picture-matching, and logic-pairing worksheets that sharpen focus and observation skills.",
       es: "50 fichas divertidas de emparejar sombras, dibujos y lógica para mejorar la concentración y observación."
@@ -386,8 +386,8 @@ window.PRODUCTS = [
     },
     price: { USD: 2.99, INR: 99 },
     oldPrice: { USD: 11.99, INR: 499 },
-    cover: "assets/cover-abc.svg",
-    banner: "assets/cover-abc.svg",
+    cover: "assets/products/phonics-abc-alphabet-tracing.jpg",
+    banner: "assets/products/phonics-abc-alphabet-tracing.jpg",
     hook: {
       en: "Combines phonics letter-sound mastery with uppercase and lowercase A–Z tracing so kids learn to read and write together.",
       es: "Combina los sonidos fonéticos con el trazo de mayúsculas y minúsculas A–Z para aprender a leer y escribir."
@@ -430,8 +430,8 @@ window.PRODUCTS = [
     },
     price: { USD: 2.99, INR: 99 },
     oldPrice: { USD: 11.99, INR: 499 },
-    cover: "assets/cover-mega.svg",
-    banner: "assets/cover-mega.svg",
+    cover: "assets/products/11000-printable-worksheets-bundle.png",
+    banner: "assets/products/11000-printable-worksheets-bundle.png",
     hook: {
       en: "Our largest 11,000+ printable worksheets, coloring pages, and busy books library—covering ages 2 to 8 across every core skill.",
       es: "Nuestra biblioteca más grande con más de 11,000 fichas, páginas para colorear y busy books para edades de 2 a 8 años."
@@ -474,8 +474,8 @@ window.PRODUCTS = [
     },
     price: { USD: 2.99, INR: 99 },
     oldPrice: { USD: 7.99, INR: 299 },
-    cover: "assets/cover-science.svg",
-    banner: "assets/cover-science.svg",
+    cover: "assets/products/5-senses-preschool-science.jpg",
+    banner: "assets/products/5-senses-preschool-science.jpg",
     hook: {
       en: "Fun, hands-on preschool science worksheets exploring sight, sound, smell, taste, and touch through sorting and matching.",
       es: "Divertidas fichas de ciencia preescolar para explorar la vista, el oído, el olfato, el gusto y el tacto jugando."
@@ -518,8 +518,8 @@ window.PRODUCTS = [
     },
     price: { USD: 2.99, INR: 99 },
     oldPrice: { USD: 9.99, INR: 399 },
-    cover: "assets/cover-animals.svg",
-    banner: "assets/cover-animals.svg",
+    cover: "assets/products/100-bird-coloring-pages.jpg",
+    banner: "assets/products/100-bird-coloring-pages.jpg",
     hook: {
       en: "100 charming bird coloring pages—owls, parrots, flamingos, robins, and songbirds—formatted for crisp A4 summer & weekend fun.",
       es: "100 adorables páginas de aves para colorear—búhos, loros, flamencos y pajaritos—en formato A4."
@@ -562,8 +562,8 @@ window.PRODUCTS = [
     },
     price: { USD: 2.99, INR: 99 },
     oldPrice: { USD: 11.99, INR: 499 },
-    cover: "assets/cover-braingym.svg",
-    banner: "assets/cover-braingym.svg",
+    cover: "assets/products/90-brain-finger-gym.jpg",
+    banner: "assets/products/90-brain-finger-gym.jpg",
     hook: {
       en: "90 two-handed finger gym, symmetry tracing, and focus-building worksheets designed to boost concentration and fine-motor control.",
       es: "90 fichas de gimnasia cerebral a dos manos, simetría y atención diseñadas para mejorar la concentración."
@@ -608,8 +608,8 @@ window.ALL_PACKS_BUNDLE = {
   },
   price: { USD: 14.99, INR: 499 },
   oldPrice: { USD: 38.87, INR: 1287 },
-  cover: "assets/cover-mega.svg",
-  banner: "assets/cover-mega.svg",
+  cover: "assets/products/11000-printable-worksheets-bundle.png",
+  banner: "assets/products/11000-printable-worksheets-bundle.png",
   hook: {
     en: "Get instant access to all 13 PaperNest A4 printable packs—10,000+ coloring pages, 11,000+ worksheets, phonics, tracing, 5 senses science, birds, and brain gym.",
     es: "Accede al instante a los 13 packs A4 de PaperNest: más de 10,000 páginas de colorear, 11,000+ fichas, fonética, trazos, ciencia y gimnasia cerebral."
