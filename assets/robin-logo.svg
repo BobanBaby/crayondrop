@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <!-- Perch branch -->
+  <path d="M22 92 Q60 88 98 92" stroke="#8C6D46" stroke-width="3" stroke-linecap="round"/>
+  <!-- Legs -->
+  <path d="M55 76 L53 89 M65 76 L67 89" stroke="#6E5233" stroke-width="2.6" stroke-linecap="round"/>
+  <!-- Tail -->
+  <path d="M28 67 L16 74 L24 79 L38 72 Z" fill="#8C6D46" stroke="#442200" stroke-width="2" stroke-linejoin="round"/>
+  <!-- Body -->
+  <ellipse cx="58" cy="60" rx="24" ry="20" fill="#B69876" stroke="#442200" stroke-width="2.2"/>
+  <!-- Orange-red robin breast -->
+  <path d="M55 43 C70 43 81 52 79 65 C77 75 66 79 56 76 C50 68 49 52 55 43 Z" fill="#FF7B1B"/>
+  <!-- Wing -->
+  <path d="M37 56 C44 47 58 49 62 60 C55 69 41 68 37 56 Z" fill="#9E7E5B" stroke="#442200" stroke-width="2"/>
+  <!-- Head -->
+  <circle cx="71" cy="40" r="14" fill="#B69876" stroke="#442200" stroke-width="2.2"/>
+  <!-- Cheek patch -->
+  <path d="M70 36 C77 36 83 41 82 48 C77 53 69 51 67 45 C66 40 67 36 70 36 Z" fill="#FF7B1B"/>
+  <!-- Beak -->
+  <path d="M84 37 L95 40 L84 44 Z" fill="#442200"/>
+  <!-- Eye -->
+  <circle cx="75" cy="36" r="2.6" fill="#0D0600"/>
+  <circle cx="75.8" cy="35.2" r="0.9" fill="#FFFFFF"/>
+</svg>

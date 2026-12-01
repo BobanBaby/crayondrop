@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Printable Pack — PaperNest</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="page-product">
+  <div class="product-hero-banner">
+    <img id="p-hero-img" src="assets/cover-winter.svg" alt="Product Preview" style="max-height: 260px; width: auto; padding: 18px 0;" />
+  </div>
+
+  <main class="product-container">
+    <a href="products.html" class="back-link" data-i18n="backToCatalog">← All Printable Packs</a>
+
+    <h1 class="product-title" id="p-title">Winter Activity Pack</h1>
+
+    <div class="price-pill-wrap">
+      <div class="price-pill">
+        <span class="old-price" id="p-old-price"></span>
+        <span id="p-price">$8.99</span>
+      </div>
+    </div>
+
+    <p class="product-hook" id="p-hook"></p>
+
+    <h2 class="section-heading" data-i18n="forYouIf">This pack is for you if...</h2>
+    <ul class="check-list" id="p-bullets"></ul>
+
+    <h2 class="section-heading" data-i18n="whatsInside">What's Inside?</h2>
+    <div class="tag-cloud" id="p-tags"></div>
+
+    <h2 class="section-heading" data-i18n="samplePreviews">Sample Pages Inside</h2>
+    <div class="preview-grid">
+      <div class="preview-card" data-lightbox-src="assets/hero-worksheets.svg" data-lightbox-caption="Sample Activity Sheet (Tap to zoom)">
+        <img src="assets/hero-worksheets.svg" alt="Sample Worksheet 1" />
+        <span>Activity Sheet (Zoom)</span>
+      </div>
+      <div class="preview-card" id="p-sample-card" data-lightbox-src="assets/cover-winter.svg" data-lightbox-caption="Pack Cover &amp; Overview">
+        <img id="p-sample-cover" src="assets/cover-winter.svg" alt="Sample Worksheet 2" />
+        <span>Cover &amp; Guide (Zoom)</span>
+      </div>
+    </div>
+
+    <h2 class="section-heading" data-i18n="parentReviews">What Parents Say</h2>
+    <div class="reviews-stack" id="p-reviews"></div>
+
+    <div class="bonus-box">
+      <div class="bonus-box__title" data-i18n="bonusTitle">Bonus for you!</div>
+      <p id="p-bonus"></p>
+    </div>
+
+    <section class="checkout-block">
+      <h2 class="checkout-block__title" data-i18n="checkoutTitle">Get My Printables</h2>
+      <form id="product-checkout-form" class="form-stack" novalidate>
+        <input id="chk-name" class="input-pill" type="text" placeholder="What's your name?" data-i18n-placeholder="namePlaceholder" required />
+        <div id="chk-err-name" class="error-hint" data-i18n="errName">Please enter your name.</div>
+
+        <input id="chk-email" class="input-pill" type="email" placeholder="Enter your email address" data-i18n-placeholder="emailPlaceholder" required />
+        <div id="chk-err-email" class="error-hint" data-i18n="errEmail">Please enter a valid email address.</div>
+
+        <div class="dotted-total">
+          <span data-i18n="totalLabel">Total</span>
+          <span class="dotted-total__dots"></span>
+          <span class="dotted-total__amount" id="chk-total">$8.99</span>
+        </div>
+
+        <button type="submit" class="btn-primary" data-i18n="purchaseBtn">Purchase</button>
+      </form>
+
+      <p class="consent-note">
+        <span data-i18n="consentPrefix">By clicking the button, you agree to our </span>
+        <a href="privacy-policy.html" data-i18n="privacyLink">Privacy and Data Processing Policy</a>
+      </p>
+    </section>
+  </main>
+
+  <div id="lightbox-modal" class="lightbox-modal" role="dialog" aria-modal="true" aria-label="Sample preview">
+    <div class="lightbox-dialog">
+      <button type="button" id="lightbox-close" class="lightbox-close" aria-label="Close preview">×</button>
+      <img id="lightbox-img" src="" alt="Sample worksheet preview" />
+      <p id="lightbox-caption" class="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <footer id="site-footer"></footer>
+
+  <script src="js/catalog.js"></script>
+  <script src="js/app.js"></script>
+  <script>
+    const PILL_CLASSES = ["pill-mint", "pill-lavender", "pill-sky", "pill-peach", "pill-cream"];
+    let currentProduct = null;
+
+    function getProductFromUrl() {
+      const params = new URLSearchParams(window.location.search);
+      const id = params.get("id");
+      if (window.ALL_PACKS_BUNDLE && id === window.ALL_PACKS_BUNDLE.id) {
+        return window.ALL_PACKS_BUNDLE;
+      }
+      return window.PRODUCTS.find((p) => p.id === id) || window.PRODUCTS[0];
+    }
+
+    function renderProduct() {
+      currentProduct = getProductFromUrl();
+      const lang = window.getLang();
+      const title = currentProduct.title[lang] || currentProduct.title.en;
+
+      document.title = title + " — PaperNest";
+      document.getElementById("p-hero-img").src = currentProduct.cover;
+      document.getElementById("p-hero-img").alt = title;
+      document.getElementById("p-sample-cover").src = currentProduct.cover;
+      document.getElementById("p-sample-card").dataset.lightboxSrc = currentProduct.cover;
+      document.getElementById("p-sample-card").dataset.lightboxCaption = title + " — Cover & Guide";
+      document.getElementById("p-title").textContent = title;
+      document.getElementById("p-hook").textContent = currentProduct.hook[lang] || currentProduct.hook.en;
+      document.getElementById("p-bonus").textContent = currentProduct.bonus[lang] || currentProduct.bonus.en;
+
+      const formatted = window.formatPrice(currentProduct.price);
+      document.getElementById("p-price").textContent = formatted;
+      document.getElementById("chk-total").textContent = formatted;
+
+      const oldPriceEl = document.getElementById("p-old-price");
+      if (currentProduct.oldPrice) {
+        oldPriceEl.textContent = window.formatPrice(currentProduct.oldPrice);
+        oldPriceEl.style.display = "inline";
+      } else {
+        oldPriceEl.style.display = "none";
+      }
+
+      const bullets = currentProduct.forYouIf[lang] || currentProduct.forYouIf.en;
+      document.getElementById("p-bullets").innerHTML = bullets.map((item) => `
+        <li>
+          <svg class="check-icon" viewBox="0 0 24 24" fill="none">
+            <circle cx="12" cy="12" r="11" fill="#2A8C7A" />
+            <path d="M7.5 12.2L10.5 15.2L16.5 9.2" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+          <span>${item}</span>
+        </li>
+      `).join("");
+
+      const tags = currentProduct.tags[lang] || currentProduct.tags.en;
+      document.getElementById("p-tags").innerHTML = tags.map((tag, i) => `
+        <span class="activity-pill ${PILL_CLASSES[i % PILL_CLASSES.length]}">${tag}</span>
+      `).join("");
+
+      document.getElementById("p-reviews").innerHTML = currentProduct.reviews.map((r) => `
+        <div class="review-bubble">
+          <div class="review-bubble__meta">
+            <span>${r.author}</span>
+            <span style="color: #ff7b1b;">${r.rating}</span>
+          </div>
+          <p>${r.text}</p>
+        </div>
+      `).join("");
+    }
+
+    window.onStoreStateChange = renderProduct;
+    document.addEventListener("DOMContentLoaded", renderProduct);
+
+    const lightboxModal = document.getElementById("lightbox-modal");
+    const lightboxImg = document.getElementById("lightbox-img");
+    const lightboxCaption = document.getElementById("lightbox-caption");
+
+    document.querySelectorAll("[data-lightbox-src]").forEach((card) => {
+      card.addEventListener("click", () => {
+        lightboxImg.src = card.dataset.lightboxSrc;
+        lightboxCaption.textContent = card.dataset.lightboxCaption || "";
+        lightboxModal.classList.add("open");
+      });
+    });
+
+    function closeLightbox() {
+      lightboxModal.classList.remove("open");
+    }
+
+    document.getElementById("lightbox-close").addEventListener("click", closeLightbox);
+    lightboxModal.addEventListener("click", (e) => {
+      if (e.target === lightboxModal) closeLightbox();
+    });
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") closeLightbox();
+    });
+
+    document.getElementById("product-checkout-form").addEventListener("submit", function (e) {
+      e.preventDefault();
+      const nameInput = document.getElementById("chk-name");
+      const emailInput = document.getElementById("chk-email");
+      if (window.validateCheckoutForm(
+        nameInput,
+        emailInput,
+        document.getElementById("chk-err-name"),
+        document.getElementById("chk-err-email")
+      )) {
+        sessionStorage.setItem("tr_lead_name", nameInput.value.trim());
+        sessionStorage.setItem("tr_lead_email", emailInput.value.trim());
+        window.location.href = "success.html?type=paid&product=" + encodeURIComponent(currentProduct.id);
+      }
+    });
+  </script>
+</body>
+</html>

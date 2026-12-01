@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PaperNest — 10 Free Printable Worksheets for Ages 3–6</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <main class="home-main">
+    <header class="brand-header">
+      <a href="products.html" class="brand-avatar" aria-label="Browse all printables">
+        <img src="assets/papernest-logo.svg" alt="PaperNest Mascot" />
+      </a>
+      <h1 class="brand-handle">papernest_kids</h1>
+    </header>
+
+    <h2 class="home-hero-title" data-i18n="heroTitle">Get 10 Free Printable Worksheets for <span style="white-space: nowrap;">Ages 3–6</span></h2>
+
+    <ul class="check-list check-list--hero">
+      <li>
+        <svg class="check-icon" viewBox="0 0 24 24" fill="none">
+          <circle cx="12" cy="12" r="11" fill="#2A8C7A" />
+          <path d="M7.5 12.2L10.5 15.2L16.5 9.2" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+        <span data-i18n="bullet1">Develop Handwriting &amp; Scissor Skills</span>
+      </li>
+      <li>
+        <svg class="check-icon" viewBox="0 0 24 24" fill="none">
+          <circle cx="12" cy="12" r="11" fill="#2A8C7A" />
+          <path d="M7.5 12.2L10.5 15.2L16.5 9.2" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+        <span data-i18n="bullet2">Learn Numbers, Colors, Shapes</span>
+      </li>
+    </ul>
+
+    <section class="optin-box">
+      <form id="lead-form" class="form-stack" novalidate>
+        <input id="lead-name" class="input-pill" type="text" placeholder="What's your name?" data-i18n-placeholder="namePlaceholder" required />
+        <div id="err-name" class="error-hint" data-i18n="errName">Please enter your name.</div>
+
+        <input id="lead-email" class="input-pill" type="email" placeholder="Enter your email address" data-i18n-placeholder="emailPlaceholder" required />
+        <div id="err-email" class="error-hint" data-i18n="errEmail">Please enter a valid email address.</div>
+
+        <button type="submit" class="btn-primary" data-i18n="sendFreeBtn">Send me free worksheets</button>
+      </form>
+
+      <p class="consent-note">
+        <span data-i18n="consentPrefix">By clicking the button, you agree to our </span>
+        <a href="privacy-policy.html" data-i18n="privacyLink">Privacy and Data Processing Policy</a>
+      </p>
+    </section>
+
+    <a href="products.html" class="browse-catalog-link" data-i18n="browseCatalog">Browse all printable packs →</a>
+
+    <div class="showcase-wrapper">
+      <img src="assets/hero-worksheets.svg" alt="10 Free Printable Worksheets Preview" />
+      <div class="showcase-badge">
+        <span>10</span>
+        <small data-i18n="tenPages">pages</small>
+      </div>
+    </div>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="js/catalog.js"></script>
+  <script src="js/app.js"></script>
+  <script>
+    document.getElementById("lead-form").addEventListener("submit", function (e) {
+      e.preventDefault();
+      const nameInput = document.getElementById("lead-name");
+      const emailInput = document.getElementById("lead-email");
+      const nameErr = document.getElementById("err-name");
+      const emailErr = document.getElementById("err-email");
+
+      if (window.validateCheckoutForm(nameInput, emailInput, nameErr, emailErr)) {
+        const cleanName = nameInput.value.trim();
+        const cleanEmail = emailInput.value.trim();
+        sessionStorage.setItem("tr_lead_name", cleanName);
+        sessionStorage.setItem("tr_lead_email", cleanEmail);
+        sessionStorage.setItem("tr_offer_start", String(Date.now()));
+        window.location.href = "offer.html?email=" + encodeURIComponent(cleanEmail) + "&name=" + encodeURIComponent(cleanName);
+      }
+    });
+  </script>
+</body>
+</html>

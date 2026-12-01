@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 400" fill="none">
+  <rect width="280" height="400" rx="16" fill="#F6F3E7"/>
+  <text x="140" y="60" text-anchor="middle" font-family="Inter, sans-serif" font-size="22" font-weight="700" fill="#0D0600">PLAY &amp; LEARN</text>
+  <text x="140" y="88" text-anchor="middle" font-family="Inter, sans-serif" font-size="17" font-weight="700" fill="#67A985">MEGA PACK</text>
+  <text x="140" y="112" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#5D5646">Complete Preschool Bundle</text>
+  <rect x="34" y="142" width="94" height="128" rx="8" fill="#FFFFFF" stroke="#E0D8BE" stroke-width="2" transform="rotate(-7 81 206)"/>
+  <rect x="148" y="142" width="94" height="128" rx="8" fill="#FFFFFF" stroke="#E0D8BE" stroke-width="2" transform="rotate(7 195 206)"/>
+  <rect x="86" y="152" width="108" height="148" rx="10" fill="#FFFFFF" stroke="#CBBF9B" stroke-width="2.5"/>
+  <text x="116" y="204" font-family="Inter, sans-serif" font-size="26" font-weight="700" fill="#FF7B1B">A</text>
+  <text x="144" y="204" font-family="Inter, sans-serif" font-size="26" font-weight="700" fill="#67A985">B</text>
+  <circle cx="114" cy="244" r="14" fill="#5EA8DF"/>
+  <polygon points="154,230 170,258 138,258" fill="#F4B400"/>
+  <rect x="66" y="334" width="148" height="32" rx="16" fill="#FF7B1B"/>
+  <text x="140" y="355" text-anchor="middle" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">146 PAGES</text>
+</svg>

@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Special 1-Hour Offer — PaperNest</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="page-offer">
+  <header class="progress-header">
+    <span class="progress-header__label">Almost complete</span>
+    <div class="progress-track">
+      <div class="progress-fill"></div>
+    </div>
+  </header>
+
+  <main class="offer-container">
+    <h1 class="offer-greeting">Hi <span id="offer-user-name">Friend</span></h1>
+
+    <div class="offer-letter">
+      <p>I'm Maya, the founder of PaperNest 👋</p>
+      <p>Your 10 free printable worksheets are on the way to <strong id="offer-user-email">your inbox</strong>! Before you go, I'd love to share a special 1-hour welcome offer on our complete <strong>Play &amp; Learn Worksheet Pack</strong> (146 pages for ages 3–6) 🔥</p>
+      <p>It's delivered in <strong>digital format</strong> right to your email after purchase—so you can print it as many times as you need for rainy days, quiet mornings, or multiple kids.</p>
+    </div>
+
+    <h2 class="section-heading">It includes:</h2>
+    <div class="offer-includes-grid">
+      <div class="offer-cat-card">
+        <div class="offer-cat-card__head">
+          <svg class="check-icon" viewBox="0 0 24 24" fill="none"><rect x="2" y="2" width="20" height="20" rx="6" fill="#2A8C7A"/><path d="M7.5 12.2L10.5 15.2L16.5 9.2" stroke="#FFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span>Counting activities (10 pages)</span>
+        </div>
+        <img class="offer-cat-card__preview" src="assets/cover-numbers.svg" alt="Counting activities" />
+      </div>
+
+      <div class="offer-cat-card">
+        <div class="offer-cat-card__head">
+          <svg class="check-icon" viewBox="0 0 24 24" fill="none"><rect x="2" y="2" width="20" height="20" rx="6" fill="#2A8C7A"/><path d="M7.5 12.2L10.5 15.2L16.5 9.2" stroke="#FFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span>Sensory &amp; art activities (18 pages)</span>
+        </div>
+        <img class="offer-cat-card__preview" src="assets/cover-ispy.svg" alt="Sensory and art activities" />
+      </div>
+
+      <div class="offer-cat-card">
+        <div class="offer-cat-card__head">
+          <svg class="check-icon" viewBox="0 0 24 24" fill="none"><rect x="2" y="2" width="20" height="20" rx="6" fill="#2A8C7A"/><path d="M7.5 12.2L10.5 15.2L16.5 9.2" stroke="#FFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span>Handwriting activities (14 pages)</span>
+        </div>
+        <img class="offer-cat-card__preview" src="assets/cover-braingym.svg" alt="Handwriting activities" />
+      </div>
+
+      <div class="offer-cat-card">
+        <div class="offer-cat-card__head">
+          <svg class="check-icon" viewBox="0 0 24 24" fill="none"><rect x="2" y="2" width="20" height="20" rx="6" fill="#2A8C7A"/><path d="M7.5 12.2L10.5 15.2L16.5 9.2" stroke="#FFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span>Scissor skill activities (11 pages)</span>
+        </div>
+        <img class="offer-cat-card__preview" src="assets/hero-worksheets.svg" alt="Scissor skills" />
+      </div>
+
+      <div class="offer-cat-card">
+        <div class="offer-cat-card__head">
+          <svg class="check-icon" viewBox="0 0 24 24" fill="none"><rect x="2" y="2" width="20" height="20" rx="6" fill="#2A8C7A"/><path d="M7.5 12.2L10.5 15.2L16.5 9.2" stroke="#FFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span>Shape learning activities (12 pages)</span>
+        </div>
+        <img class="offer-cat-card__preview" src="assets/cover-preschool.svg" alt="Shape learning" />
+      </div>
+
+      <div class="offer-more-card">
+        <strong>and 81 more 💥</strong>
+        <p>Each worksheet is carefully designed to engage young minds and make learning an adventure.</p>
+      </div>
+    </div>
+
+    <p style="font-size: 16px; line-height: 1.6; text-align: center;">
+      The standard price for 146 pages is <strong id="offer-copy-old">$16.99</strong>—but for the next hour 🎉 you can grab it with a <strong>30% discount for only <span id="offer-copy-new">$11.89</span></strong>!
+    </p>
+
+    <div class="offer-showcase-row">
+      <div class="offer-cover-wrap">
+        <img src="assets/cover-preschool.svg" alt="Play &amp; Learn Worksheet Pack 146 pages" />
+        <div class="discount-badge-circle">-30%</div>
+      </div>
+      <div class="offer-price-stack">
+        <span class="old-price" id="offer-old-price">$16.99</span>
+        <span class="new-price" id="offer-new-price">$11.89</span>
+      </div>
+    </div>
+
+    <div class="timer-tiles" aria-label="Offer countdown timer">
+      <div class="timer-tile" id="t-h1">0</div>
+      <div class="timer-tile" id="t-h2">0</div>
+      <span class="timer-colon">:</span>
+      <div class="timer-tile" id="t-m1">5</div>
+      <div class="timer-tile" id="t-m2">9</div>
+      <span class="timer-colon">:</span>
+      <div class="timer-tile" id="t-s1">5</div>
+      <div class="timer-tile" id="t-s2">9</div>
+    </div>
+
+    <button id="offer-buy-btn" type="button" class="btn-primary" style="min-height: 70px; font-size: 17px;">
+      Get Activity Worksheet Pack with 146 pages for <span id="offer-btn-price" style="margin-left: 5px;">$11.89</span>
+    </button>
+
+    <div class="offer-or-divider">OR</div>
+
+    <a href="success.html?type=free" class="btn-beige-decline">
+      No thanks. Just send me 10 free printable worksheets
+    </a>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="js/catalog.js"></script>
+  <script src="js/app.js"></script>
+  <script>
+    function renderOfferPricing() {
+      const mega = window.PRODUCTS.find((p) => p.id === "preschool-activity") || window.PRODUCTS[0];
+      const discounted = {
+        USD: +(mega.price.USD * 0.7).toFixed(2),
+        INR: Math.round(mega.price.INR * 0.7)
+      };
+      const oldStr = window.formatPrice(mega.price);
+      const newStr = window.formatPrice(discounted);
+
+      document.getElementById("offer-copy-old").textContent = oldStr;
+      document.getElementById("offer-copy-new").textContent = newStr;
+      document.getElementById("offer-old-price").textContent = oldStr;
+      document.getElementById("offer-new-price").textContent = newStr;
+      document.getElementById("offer-btn-price").textContent = newStr;
+    }
+
+    function startTimer() {
+      const start = Number(sessionStorage.getItem("tr_offer_start")) || Date.now();
+      const durationMs = 60 * 60 * 1000;
+      function tick() {
+        const remaining = Math.max(0, durationMs - (Date.now() - start));
+        const totalSecs = Math.floor(remaining / 1000);
+        const hrs = String(Math.floor(totalSecs / 3600)).padStart(2, "0");
+        const mins = String(Math.floor((totalSecs % 3600) / 60)).padStart(2, "0");
+        const secs = String(totalSecs % 60).padStart(2, "0");
+        document.getElementById("t-h1").textContent = hrs[0];
+        document.getElementById("t-h2").textContent = hrs[1];
+        document.getElementById("t-m1").textContent = mins[0];
+        document.getElementById("t-m2").textContent = mins[1];
+        document.getElementById("t-s1").textContent = secs[0];
+        document.getElementById("t-s2").textContent = secs[1];
+      }
+      tick();
+      setInterval(tick, 1000);
+    }
+
+    window.onStoreStateChange = renderOfferPricing;
+    document.addEventListener("DOMContentLoaded", () => {
+      const params = new URLSearchParams(window.location.search);
+      const urlEmail = params.get("email");
+      const urlName = params.get("name");
+      const storedEmail = sessionStorage.getItem("tr_lead_email");
+
+      const email = urlEmail || storedEmail || "your inbox";
+      let name = urlName || (urlEmail ? "" : sessionStorage.getItem("tr_lead_name")) || "";
+      if (!name && urlEmail && urlEmail.includes("@")) {
+        const prefix = urlEmail.split("@")[0];
+        name = prefix.charAt(0).toUpperCase() + prefix.slice(1);
+      }
+
+      if (urlEmail) sessionStorage.setItem("tr_lead_email", urlEmail);
+      if (name) sessionStorage.setItem("tr_lead_name", name);
+
+      document.getElementById("offer-user-name").textContent = name || "Friend";
+      document.getElementById("offer-user-email").textContent = email;
+
+      renderOfferPricing();
+      startTimer();
+    });
+
+    document.getElementById("offer-buy-btn").addEventListener("click", function () {
+      window.location.href = "success.html?type=paid&product=preschool-activity";
+    });
+  </script>
+</body>
+</html>
