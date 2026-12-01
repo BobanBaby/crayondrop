@@ -1,7 +1,7 @@
 /**
  * ============================================================================
  * STOREFRONT CONFIGURATION & CATALOG DATA
- * Edit this file to customize your brand, social links, products, and PDFs.
+ * 13 Reference A4 Printable Packs & Bundles (₹99.00 each)
  * ============================================================================
  */
 
@@ -22,315 +22,620 @@ window.STORE_CONFIG = {
 
 window.PRODUCTS = [
   {
-    id: "animals-coloring-pack",
-    categories: ["kids", "animals"],
+    id: "10000-coloring-mega-bundle",
+    categories: ["coloring", "bundles"],
     title: {
-      en: "Wild & Farm Animals Coloring",
-      es: "Colorear Animales de Granja y Selva"
+      en: "10,000+ Coloring Pages Mega Bundle",
+      es: "Mega Pack 10,000+ Páginas de Colorear"
     },
     subtitle: {
-      en: "60+ bold A4 coloring pages • Ages 3–6",
-      es: "Más de 60 páginas A4 para colorear • 3–6 años"
+      en: "Kids & Adults • A4 Printable PDF",
+      es: "Niños y Adultos • PDF Imprimible A4"
     },
-    price: { USD: 4.99, INR: 249 },
-    oldPrice: { USD: 7.99, INR: 399 },
-    cover: "assets/cover-animals.svg",
-    banner: "assets/cover-animals.svg",
-    hook: {
-      en: "60+ adorable, bold-line animal coloring sheets—from friendly lions and elephants to cozy farm animals, formatted for crisp A4 printing.",
-      es: "Más de 60 láminas de animales con líneas gruesas para colorear—desde leones y elefantes hasta animales de granja en formato A4."
-    },
-    forYouIf: {
-      en: [
-        "Your child (ages 3–6) loves lions, puppies, elephants, and farm animals",
-        "You want bold, uncluttered outlines that are easy for little hands to color",
-        "You want screen-free quiet time ready to print on A4 paper in seconds"
-      ],
-      es: [
-        "Tu peque (3–6 años) ama los leones, perritos y animales de granja",
-        "Quieres trazos gruesos y claros fáciles de colorear",
-        "Quieres momentos tranquilos sin pantallas listos para imprimir en A4"
-      ]
-    },
-    tags: {
-      en: ["60+ A4 Pages", "Farm Animals", "Jungle Safari", "Ocean Friends", "Bold Outlines", "Crayon Friendly", "No Bleed", "Unlimited Reprints"],
-      es: ["60+ Páginas A4", "Granja", "Selva", "Océano", "Líneas Gruesas", "Para Crayones", "Impresión Ilimitada"]
-    },
-    bonus: {
-      en: "Includes 10 Printable Animal Mask Cut-Outs!",
-      es: "¡Incluye 10 máscaras de animales recortables!"
-    },
-    reviews: [
-      { author: "Maya R.", rating: "★★★★★", text: "The thick outlines are perfect for my 4-year-old. Prints super cleanly on A4 paper!" },
-      { author: "Daniel K.", rating: "★★★★★", text: "We keep a stack in the car and at the dining table—instant quiet time." }
-    ],
-    pdfName: "PaperNest-Animals-Coloring-A4.pdf"
-  },
-  {
-    id: "dinosaur-adventure-pack",
-    categories: ["kids", "animals"],
-    title: {
-      en: "Dinosaur Adventure Coloring",
-      es: "Colorear Dinosaurios"
-    },
-    subtitle: {
-      en: "50+ friendly dino A4 pages • Ages 3–6",
-      es: "Más de 50 páginas A4 de dinosaurios • 3–6 años"
-    },
-    price: { USD: 4.99, INR: 249 },
-    oldPrice: { USD: 7.99, INR: 399 },
-    cover: "assets/cover-dinos.svg",
-    banner: "assets/cover-dinos.svg",
-    hook: {
-      en: "50+ cute, kid-friendly T-Rex, Triceratops, and volcano coloring pages designed to spark creativity without screens.",
-      es: "Más de 50 dibujos adorables de T-Rex, Triceratops y volcanes para despertar la creatividad sin pantallas."
-    },
-    forYouIf: {
-      en: [
-        "You have a little dinosaur fan at home who never gets tired of T-Rex",
-        "You need easy rainy-day or birthday party coloring sheets",
-        "You want crisp black-and-white A4 pages that save printer ink"
-      ],
-      es: [
-        "Tienes un fan de los dinosaurios en casa",
-        "Necesitas dibujos rápidos para días de lluvia o fiestas",
-        "Quieres páginas A4 en blanco y negro que ahorran tinta"
-      ]
-    },
-    tags: {
-      en: ["50+ A4 Pages", "T-Rex", "Triceratops", "Baby Dinos", "Volcanoes", "Ink-Friendly", "Ages 3–6"],
-      es: ["50+ Páginas A4", "T-Rex", "Triceratops", "Bebés Dino", "Volcanes", "Ahorra Tinta", "3–6 Años"]
-    },
-    bonus: {
-      en: "Includes a Printable Dino Name Tracing Mini-Book!",
-      es: "¡Incluye un mini-libro imprimible de nombres de dinosaurios!"
-    },
-    reviews: [
-      { author: "Priya S.", rating: "★★★★★", text: "Printed 15 sheets for my son's dino-themed birthday party—huge hit!" }
-    ],
-    pdfName: "PaperNest-Dinosaur-Coloring-A4.pdf"
-  },
-  {
-    id: "vehicles-transport-pack",
-    categories: ["kids", "abc-vehicles"],
-    title: {
-      en: "Trucks, Trains & Vehicles Pack",
-      es: "Camiones, Trenes y Vehículos"
-    },
-    subtitle: {
-      en: "50+ A4 coloring sheets • Ages 3–6",
-      es: "Más de 50 hojas A4 para colorear • 3–6 años"
-    },
-    price: { USD: 4.99, INR: 249 },
-    oldPrice: { USD: 7.99, INR: 399 },
-    cover: "assets/cover-vehicles.svg",
-    banner: "assets/cover-vehicles.svg",
-    hook: {
-      en: "Fire trucks, excavators, airplanes, rockets, and trains—50+ high-contrast A4 coloring pages for kids who love things that go.",
-      es: "Camiones de bomberos, excavadoras, aviones, cohetes y trenes en más de 50 láminas A4 de alto contraste."
-    },
-    forYouIf: {
-      en: [
-        "Your child is obsessed with construction trucks, trains, or rockets",
-        "You want travel-friendly printables for flights and restaurant waits",
-        "You want to encourage fine-motor pencil grip through coloring"
-      ],
-      es: [
-        "A tu peque le encantan los camiones, trenes o cohetes",
-        "Quieres imprimibles fáciles para viajes y restaurantes",
-        "Quieres fomentar el agarre del lápiz coloreando"
-      ]
-    },
-    tags: {
-      en: ["50+ A4 Pages", "Fire Trucks", "Excavators", "Trains", "Airplanes", "Space Rockets", "Bold Lines"],
-      es: ["50+ Páginas A4", "Bomberos", "Excavadoras", "Trenes", "Aviones", "Cohetes", "Líneas Gruesas"]
-    },
-    bonus: {
-      en: "Includes Printable Road & Track Coloring Mats!",
-      es: "¡Incluye láminas de carreteras y vías para colorear!"
-    },
-    reviews: [
-      { author: "Sophia L.", rating: "★★★★★", text: "My 3-year-old asks for the excavator page every single morning." }
-    ],
-    pdfName: "PaperNest-Vehicles-Coloring-A4.pdf"
-  },
-  {
-    id: "abc-numbers-coloring",
-    categories: ["kids", "abc-vehicles"],
-    title: {
-      en: "ABC & Numbers Coloring Book",
-      es: "Libro de Colorear ABC y Números"
-    },
-    subtitle: {
-      en: "65+ early learning A4 pages • Ages 3–6",
-      es: "Más de 65 páginas A4 educativas • 3–6 años"
-    },
-    price: { USD: 5.99, INR: 299 },
-    oldPrice: { USD: 8.99, INR: 449 },
-    cover: "assets/cover-abc.svg",
-    banner: "assets/cover-abc.svg",
-    hook: {
-      en: "Learn A–Z letters and numbers 1–20 through playful bubble-letter coloring, object matching, and gentle tracing.",
-      es: "Aprende las letras A–Z y los números del 1 al 20 coloreando letras grandes, asociando objetos y trazando."
-    },
-    forYouIf: {
-      en: [
-        "Your child is starting preschool or kindergarten soon",
-        "You want learning letters and numbers to feel like art time, not homework",
-        "You want reusable A4 sheets you can print anytime"
-      ],
-      es: [
-        "Tu peque empieza pronto el cole o preescolar",
-        "Quieres que aprender letras y números sea divertido como pintar",
-        "Quieres hojas A4 reutilizables para imprimir cuando quieras"
-      ]
-    },
-    tags: {
-      en: ["65+ A4 Pages", "Alphabet A–Z", "Numbers 1–20", "Bubble Letters", "Trace & Color", "Preschool Prep"],
-      es: ["65+ Páginas A4", "Abecedario A–Z", "Números 1–20", "Letras Grandes", "Trazar y Colorear", "Preescolar"]
-    },
-    bonus: {
-      en: "Includes Printable A–Z Wall Poster Flashcards!",
-      es: "¡Incluye tarjetas imprimibles del abecedario A–Z!"
-    },
-    reviews: [
-      { author: "Neha P.", rating: "★★★★★", text: "Such a gentle, fun way to practice letters without forcing drills." }
-    ],
-    pdfName: "PaperNest-ABC-Numbers-Coloring-A4.pdf"
-  },
-  {
-    id: "kids-activity-mega-pack",
-    categories: ["kids", "animals", "abc-vehicles"],
-    title: {
-      en: "150-Page Coloring & Activity Pack",
-      es: "Mega Pack 150 Páginas de Colorear"
-    },
-    subtitle: {
-      en: "150+ A4 pages • Kids bestseller",
-      es: "Más de 150 páginas A4 • El más vendido"
-    },
-    price: { USD: 9.99, INR: 499 },
-    oldPrice: { USD: 15.99, INR: 799 },
+    price: { USD: 2.99, INR: 99 },
+    oldPrice: { USD: 7.99, INR: 299 },
     cover: "assets/cover-mega.svg",
     banner: "assets/cover-mega.svg",
     hook: {
-      en: "Our bestselling 150-page A4 collection combining animals, dinosaurs, vehicles, ABCs, numbers, mazes, and dot-to-dot puzzles.",
-      es: "Nuestra colección más vendida de 150 páginas A4 con animales, dinosaurios, vehículos, abecedario, laberintos y unir puntos."
+      en: "10,000+ A4 printable coloring pages for both kids and adults—animals, dinosaurs, vehicles, mandalas, flowers, and giftable themes.",
+      es: "Más de 10,000 páginas A4 para colorear para niños y adultos—animales, dinosaurios, vehículos, mandalas y flores."
     },
     forYouIf: {
       en: [
-        "You want months of screen-free creative play in one A4 PDF download",
-        "You want variety—coloring, simple mazes, tracing, and dot-to-dot",
-        "You want the best per-page value for siblings ages 3–6"
+        "You want an endless library of A4 coloring pages for kids and adults",
+        "You want instant screen-free creative time for home, travel, or gifting",
+        "You want crisp black-and-white outlines ready to print anytime"
       ],
       es: [
-        "Quieres meses de juego creativo sin pantallas en un solo PDF A4",
-        "Quieres variedad: colorear, laberintos, trazos y unir puntos",
-        "Buscas el mejor valor por página para hermanos de 3–6 años"
+        "Quieres una biblioteca enorme de páginas A4 para niños y adultos",
+        "Quieres creatividad sin pantallas en casa o de viaje",
+        "Quieres trazos limpios listos para imprimir"
       ]
     },
     tags: {
-      en: ["150 A4 Pages", "Animals", "Dinosaurs", "Vehicles", "ABC & 123", "Easy Mazes", "Dot-to-Dot", "Color by Number"],
-      es: ["150 Páginas A4", "Animales", "Dinosaurios", "Vehículos", "ABC y 123", "Laberintos", "Unir Puntos", "Colorear por Número"]
+      en: ["10,000+ Pages", "Kids & Adults", "A4 Printable", "Animals", "Mandalas", "Instant PDF"],
+      es: ["10,000+ Páginas", "Niños y Adultos", "Tamaño A4", "Animales", "Mandalas", "PDF Instantáneo"]
     },
     bonus: {
-      en: "Includes a Printable 'Super Artist' Certificate & Reward Badges!",
-      es: "¡Incluye Diploma de 'Súper Artista' y pegatinas imprimibles!"
+      en: "Includes Bonus Adult Stress-Relief Mandalas & Kids Gift Pages!",
+      es: "¡Incluye páginas extra de mandalas anti-estrés para adultos!"
     },
     reviews: [
-      { author: "Claire T.", rating: "★★★★★", text: "150 pages for ₹499 is unbeatable. We print 4–5 fresh sheets every weekend." },
-      { author: "Arjun M.", rating: "★★★★★", text: "Clean bold lines, zero clutter, and works on our home A4 printer." }
+      { author: "Maya R.", rating: "★★★★★", text: "Unbelievable collection for ₹99! Both my kids and I use it every weekend." }
     ],
-    pdfName: "PaperNest-150-Page-Coloring-Mega-A4.pdf"
+    pdfName: "PaperNest-10000-Coloring-Mega-Bundle-A4.pdf"
   },
   {
-    id: "calm-mandala-adults",
-    categories: ["adults"],
+    id: "400-kids-learning-activities",
+    categories: ["bundles", "tracing-math"],
     title: {
-      en: "Mindful Mandalas (Adults & Teens)",
-      es: "Mandalas Anti-Estrés (Adultos)"
+      en: "400+ Kids Learning Activities Bundle",
+      es: "Pack 400+ Actividades de Aprendizaje"
     },
     subtitle: {
-      en: "80+ intricate A4 stress-relief pages",
-      es: "Más de 80 mandalas A4 para relajarse"
+      en: "Preschool & Kindergarten • A4 Printable",
+      es: "Preescolar y Jardín • Imprimible A4"
     },
-    price: { USD: 5.99, INR: 299 },
-    oldPrice: { USD: 9.99, INR: 499 },
-    cover: "assets/cover-mandala.svg",
-    banner: "assets/cover-mandala.svg",
+    price: { USD: 2.99, INR: 99 },
+    oldPrice: { USD: 9.99, INR: 399 },
+    cover: "assets/cover-preschool.svg",
+    banner: "assets/cover-preschool.svg",
     hook: {
-      en: "80+ calming geometric mandalas, florals, and botanical patterns on crisp A4 paper—perfect for evening relaxation or gifting.",
-      es: "Más de 80 mandalas geométricos y flores en tamaño A4—perfecto para desconectar del teléfono y relajarse."
+      en: "400+ engaging preschool and kindergarten learning activities covering early math, matching, sorting, and fine-motor play on A4 paper.",
+      es: "Más de 400 actividades de preescolar que cubren matemáticas iniciales, emparejamiento y motricidad fina en papel A4."
     },
     forYouIf: {
       en: [
-        "You want to unwind without scrolling on your phone before bed",
-        "You enjoy colored pencils, gel pens, or fine-liner art",
-        "You want a thoughtful printable gift for teens, parents, or teachers"
+        "You want structured preschool & kindergarten worksheets ready to print",
+        "You want hands-on learning without screen time",
+        "You want A4 printable pages you can reuse all year"
       ],
       es: [
-        "Quieres relajarte sin mirar el móvil antes de dormir",
-        "Disfrutas pintando con lápices de colores o rotuladores finos",
-        "Quieres un regalo imprimible para adultos, jóvenes o profes"
+        "Quieres fichas de preescolar listas para imprimir",
+        "Buscas aprendizaje práctico sin pantallas",
+        "Quieres páginas A4 reutilizables todo el año"
       ]
     },
     tags: {
-      en: ["80+ A4 Pages", "Geometric Mandalas", "Floral Art", "Stress Relief", "Teens & Adults", "Single-Sided Print"],
-      es: ["80+ Páginas A4", "Mandalas", "Arte Floral", "Anti-Estrés", "Adultos y Jóvenes", "Una Cara"]
+      en: ["400+ Pages", "Preschool", "Kindergarten", "A4 Format", "Early Learning", "Instant PDF"],
+      es: ["400+ Páginas", "Preescolar", "Jardín", "Formato A4", "Aprendizaje", "PDF Instantáneo"]
     },
     bonus: {
-      en: "Includes 12 Printable Positive Affirmation Bookmarks to Color!",
-      es: "¡Incluye 12 marcapáginas con frases positivas para colorear!"
+      en: "Includes Editable Template Guide & Reward Stickers!",
+      es: "¡Incluye pegatinas imprimibles de recompensa!"
     },
     reviews: [
-      { author: "Hannah W.", rating: "★★★★★", text: "My daughter colors her dino pages while I color these mandalas right next to her!" }
+      { author: "Priya S.", rating: "★★★★★", text: "400+ activities for ₹99 is a steal. Prints super cleanly on A4." }
     ],
-    pdfName: "PaperNest-Mindful-Mandalas-A4.pdf"
+    pdfName: "PaperNest-400-Kids-Learning-Activities-A4.pdf"
+  },
+  {
+    id: "kids-educational-printables-bundle",
+    categories: ["bundles", "coloring"],
+    title: {
+      en: "Kids Educational Printables Bundle",
+      es: "Pack Educativo y Busy Books"
+    },
+    subtitle: {
+      en: "Worksheets, Coloring & Busy Books • A4",
+      es: "Fichas, Colorear y Busy Books • A4"
+    },
+    price: { USD: 2.99, INR: 99 },
+    oldPrice: { USD: 9.99, INR: 399 },
+    cover: "assets/cover-animals.svg",
+    banner: "assets/cover-animals.svg",
+    hook: {
+      en: "An all-in-one educational printables bundle packed with worksheets, coloring pages, and interactive busy book cutouts.",
+      es: "Un paquete educativo completo con fichas, páginas para colorear y actividades interactivas tipo Busy Book."
+    },
+    forYouIf: {
+      en: [
+        "You want busy books, worksheets, and coloring pages in one download",
+        "You want interactive cut-and-paste activities for ages 3–6",
+        "You want ready-to-print A4 PDFs"
+      ],
+      es: [
+        "Quieres busy books, fichas y páginas para colorear en una descarga",
+        "Buscas actividades de recortar y pegar para 3–6 años",
+        "Quieres PDFs tamaño A4 listos para imprimir"
+      ]
+    },
+    tags: {
+      en: ["Busy Books", "Worksheets", "Coloring Pages", "Cut & Paste", "A4 Printable"],
+      es: ["Busy Books", "Fichas", "Colorear", "Recortables", "Tamaño A4"]
+    },
+    bonus: {
+      en: "Includes Printable Velcro Busy Book Assembly Tips!",
+      es: "¡Incluye guía rápida para armar tu Busy Book!"
+    },
+    reviews: [
+      { author: "Arjun M.", rating: "★★★★★", text: "The busy book pages kept my toddler engaged for an hour straight." }
+    ],
+    pdfName: "PaperNest-Kids-Educational-Printables-A4.pdf"
+  },
+  {
+    id: "kids-activities-mega-bundle",
+    categories: ["bundles", "tracing-math"],
+    title: {
+      en: "Kids Activities Mega Bundle",
+      es: "Mega Pack Actividades Infantiles"
+    },
+    subtitle: {
+      en: "ABC, Math, Tracing & Coloring • A4 PDF",
+      es: "ABC, Mates, Trazos y Colorear • A4"
+    },
+    price: { USD: 2.99, INR: 99 },
+    oldPrice: { USD: 11.99, INR: 499 },
+    cover: "assets/cover-mega.svg",
+    banner: "assets/cover-mega.svg",
+    hook: {
+      en: "Complete homeschool & preschool learning pack combining ABCs, early math, tracing, and coloring pages in instant A4 PDFs.",
+      es: "Pack completo de preescolar y educación en casa con ABC, matemáticas, trazos y dibujos para colorear en A4."
+    },
+    forYouIf: {
+      en: [
+        "You want ABC, math, tracing, and coloring all together",
+        "You are homeschooling or prepping a preschooler/kindergartener",
+        "You want instant A4 PDF downloads"
+      ],
+      es: [
+        "Quieres ABC, mates, trazos y colorear todo junto",
+        "Estás preparando a tu peque para el cole",
+        "Quieres descargas PDF en A4 al instante"
+      ]
+    },
+    tags: {
+      en: ["ABC", "Math", "Tracing", "Coloring", "Homeschool", "A4 PDF"],
+      es: ["ABC", "Mates", "Trazos", "Colorear", "Educación en Casa", "PDF A4"]
+    },
+    bonus: {
+      en: "Includes Printable Daily Homeschool Checklist!",
+      es: "¡Incluye lista diaria imprimible!"
+    },
+    reviews: [
+      { author: "Claire T.", rating: "★★★★★", text: "Everything we need for preschool prep in one clean bundle." }
+    ],
+    pdfName: "PaperNest-Kids-Activities-Mega-Bundle-A4.pdf"
+  },
+  {
+    id: "printable-phonics-workbook",
+    categories: ["phonics-abc"],
+    title: {
+      en: "Printable Phonics Workbook for Kids",
+      es: "Cuaderno de Fonética (Phonics)"
+    },
+    subtitle: {
+      en: "CVC Words, Sight Words & Blends • A4",
+      es: "Palabras CVC, Sight Words y Mezclas • A4"
+    },
+    price: { USD: 2.99, INR: 99 },
+    oldPrice: { USD: 11.99, INR: 499 },
+    cover: "assets/cover-abc.svg",
+    banner: "assets/cover-abc.svg",
+    hook: {
+      en: "Step-by-step phonics workbook covering CVC words, sight words, and consonant blends—built to help early readers gain confidence.",
+      es: "Cuaderno paso a paso de fonética en inglés con palabras CVC, sight words y mezclas para primeros lectores."
+    },
+    forYouIf: {
+      en: [
+        "Your child is learning to sound out 3-letter CVC words and sight words",
+        "You want structured reading practice without boring drills",
+        "You want crisp A4 worksheets for home or tutoring"
+      ],
+      es: [
+        "Tu peque está aprendiendo a leer palabras CVC y sight words",
+        "Quieres práctica estructurada y divertida",
+        "Quieres hojas A4 limpias para casa o clases"
+      ]
+    },
+    tags: {
+      en: ["CVC Words", "Sight Words", "Blends", "Early Reading", "Phonics", "A4 PDF"],
+      es: ["Palabras CVC", "Sight Words", "Fonética", "Lectura Inicial", "PDF A4"]
+    },
+    bonus: {
+      en: "Includes Printable CVC Word Flashcards!",
+      es: "¡Incluye tarjetas imprimibles de palabras CVC!"
+    },
+    reviews: [
+      { author: "Neha P.", rating: "★★★★★", text: "My 5-year-old started blending CVC words in just two weeks!" }
+    ],
+    pdfName: "PaperNest-Phonics-Workbook-A4.pdf"
+  },
+  {
+    id: "preschool-kindergarten-600-pages",
+    categories: ["bundles", "tracing-math"],
+    title: {
+      en: "Preschool & Kindergarten Bundle (600+ Pages)",
+      es: "Pack Preescolar 600+ Páginas"
+    },
+    subtitle: {
+      en: "Tracing, Alphabet, Math & Dot Markers • A4",
+      es: "Trazos, Alfabeto, Mates y Puntos • A4"
+    },
+    price: { USD: 2.99, INR: 99 },
+    oldPrice: { USD: 7.99, INR: 299 },
+    cover: "assets/cover-numbers.svg",
+    banner: "assets/cover-numbers.svg",
+    hook: {
+      en: "Over 600 A4 pages of tracing, alphabet practice, early math, dot marker sheets, and fine-motor skill builders.",
+      es: "Más de 600 páginas A4 de trazos, abecedario, matemáticas iniciales, marcadores de puntos y motricidad fina."
+    },
+    forYouIf: {
+      en: [
+        "You want a massive 600+ page curriculum for ages 3–6",
+        "Your child enjoys dot markers, tracing, and counting games",
+        "You want instant A4 printable PDFs"
+      ],
+      es: [
+        "Quieres un paquete enorme de más de 600 páginas para 3–6 años",
+        "A tu peque le gustan los marcadores de puntos, trazos y conteo",
+        "Quieres PDFs imprimibles en A4"
+      ]
+    },
+    tags: {
+      en: ["600+ Pages", "Tracing", "Alphabet", "Math", "Dot Markers", "Fine Motor", "A4"],
+      es: ["600+ Páginas", "Trazos", "Alfabeto", "Mates", "Puntos", "Motricidad", "A4"]
+    },
+    bonus: {
+      en: "Includes Printable Alphabet Dot-Marker Pages A–Z!",
+      es: "¡Incluye páginas de puntos del abecedario A–Z!"
+    },
+    reviews: [
+      { author: "Sophia L.", rating: "★★★★★", text: "600 pages for ₹99! We've barely scratched the surface and my daughter loves it." }
+    ],
+    pdfName: "PaperNest-Preschool-600-Pages-A4.pdf"
+  },
+  {
+    id: "500-tracing-worksheets",
+    categories: ["tracing-math"],
+    title: {
+      en: "500+ Tracing Worksheets for Kids",
+      es: "500+ Hojas de Trazos para Niños"
+    },
+    subtitle: {
+      en: "Preschool & Kindergarten • A4 Printable",
+      es: "Preescolar y Jardín • Imprimible A4"
+    },
+    price: { USD: 2.99, INR: 99 },
+    oldPrice: { USD: 7.99, INR: 299 },
+    cover: "assets/hero-worksheets.svg",
+    banner: "assets/hero-worksheets.svg",
+    hook: {
+      en: "500+ pre-writing line tracing, curve, shape, letter, and number tracing worksheets to build confident pencil control.",
+      es: "Más de 500 hojas de trazos de líneas, curvas, formas, letras y números para mejorar el control del lápiz."
+    },
+    forYouIf: {
+      en: [
+        "Your child is building hand strength and pencil grip",
+        "You want progressive tracing from simple lines to letters & numbers",
+        "You want reusable A4 sheets to print or laminate"
+      ],
+      es: [
+        "Tu peque está practicando el agarre del lápiz",
+        "Quieres trazos progresivos desde líneas simples hasta letras",
+        "Quieres hojas A4 para imprimir o plastificar"
+      ]
+    },
+    tags: {
+      en: ["500+ Pages", "Line Tracing", "Shapes", "Pencil Control", "Pre-Writing", "A4 PDF"],
+      es: ["500+ Páginas", "Trazos", "Formas", "Control del Lápiz", "Pre-Escritura", "PDF A4"]
+    },
+    bonus: {
+      en: "Includes Curved & Zig-Zag Scissor Practice Strips!",
+      es: "¡Incluye tiras de práctica para tijeras!"
+    },
+    reviews: [
+      { author: "Daniel K.", rating: "★★★★★", text: "Helped my 4-year-old's handwriting improve noticeably in a month." }
+    ],
+    pdfName: "PaperNest-500-Tracing-Worksheets-A4.pdf"
+  },
+  {
+    id: "printable-matching-50",
+    categories: ["tracing-math"],
+    title: {
+      en: "Printable Matching Worksheets (50 Pages)",
+      es: "50 Fichas de Emparejamiento"
+    },
+    subtitle: {
+      en: "Preschool & Kindergarten • A4 Printable",
+      es: "Preescolar y Jardín • Imprimible A4"
+    },
+    price: { USD: 2.99, INR: 99 },
+    oldPrice: { USD: 6.99, INR: 249 },
+    cover: "assets/cover-ispy.svg",
+    banner: "assets/cover-ispy.svg",
+    hook: {
+      en: "50 playful shadow-matching, picture-matching, and logic-pairing worksheets that sharpen focus and observation skills.",
+      es: "50 fichas divertidas de emparejar sombras, dibujos y lógica para mejorar la concentración y observación."
+    },
+    forYouIf: {
+      en: [
+        "Your child enjoys spot-and-match puzzles",
+        "You want quick 10-minute brain warmups before preschool",
+        "You want clean, ink-friendly A4 worksheets"
+      ],
+      es: [
+        "A tu peque le gustan los juegos de buscar y emparejar",
+        "Quieres ejercicios rápidos de 10 minutos",
+        "Quieres fichas A4 limpias que ahorran tinta"
+      ]
+    },
+    tags: {
+      en: ["50 Pages", "Shadow Match", "Visual Logic", "Preschool", "A4 Printable"],
+      es: ["50 Páginas", "Sombras", "Lógica Visual", "Preescolar", "Tamaño A4"]
+    },
+    bonus: {
+      en: "Includes 10 Animal & Fruit Memory Match Cards!",
+      es: "¡Incluye 10 tarjetas de memoria de animales y frutas!"
+    },
+    reviews: [
+      { author: "Hannah W.", rating: "★★★★★", text: "Super clean, easy to understand without needing to read instructions." }
+    ],
+    pdfName: "PaperNest-50-Matching-Worksheets-A4.pdf"
+  },
+  {
+    id: "phonics-abc-alphabet-tracing",
+    categories: ["phonics-abc", "tracing-math"],
+    title: {
+      en: "Phonics Workbook & ABC Alphabet Tracing",
+      es: "Fonética y Trazos del Abecedario ABC"
+    },
+    subtitle: {
+      en: "Letter Sounds & A–Z Tracing • A4 PDF",
+      es: "Sonidos y Trazos A–Z • PDF A4"
+    },
+    price: { USD: 2.99, INR: 99 },
+    oldPrice: { USD: 11.99, INR: 499 },
+    cover: "assets/cover-abc.svg",
+    banner: "assets/cover-abc.svg",
+    hook: {
+      en: "Combines phonics letter-sound mastery with uppercase and lowercase A–Z tracing so kids learn to read and write together.",
+      es: "Combina los sonidos fonéticos con el trazo de mayúsculas y minúsculas A–Z para aprender a leer y escribir."
+    },
+    forYouIf: {
+      en: [
+        "You want phonics sounds paired directly with ABC letter tracing",
+        "Your child is mastering uppercase & lowercase letters",
+        "You want A4 sheets ready to print anytime"
+      ],
+      es: [
+        "Quieres unir fonética con el trazo de las letras ABC",
+        "Tu peque está aprendiendo mayúsculas y minúsculas",
+        "Quieres hojas A4 listas para imprimir"
+      ]
+    },
+    tags: {
+      en: ["Phonics", "ABC Tracing", "A–Z Sounds", "Uppercase & Lowercase", "A4 PDF"],
+      es: ["Fonética", "Trazos ABC", "Sonidos A–Z", "Mayúsculas y Minúsculas", "PDF A4"]
+    },
+    bonus: {
+      en: "Includes Printable A–Z Phonics Sound Chart!",
+      es: "¡Incluye póster imprimible de sonidos A–Z!"
+    },
+    reviews: [
+      { author: "Meera V.", rating: "★★★★★", text: "Great pairing of phonics and writing practice on every page." }
+    ],
+    pdfName: "PaperNest-Phonics-ABC-Tracing-A4.pdf"
+  },
+  {
+    id: "11000-printable-worksheets-bundle",
+    categories: ["bundles", "coloring", "tracing-math"],
+    title: {
+      en: "11,000+ Printable Worksheets Bundle",
+      es: "Mega Pack 11,000+ Fichas Imprimibles"
+    },
+    subtitle: {
+      en: "Worksheets, Coloring & Busy Books • A4",
+      es: "Fichas, Colorear y Busy Books • A4"
+    },
+    price: { USD: 2.99, INR: 99 },
+    oldPrice: { USD: 11.99, INR: 499 },
+    cover: "assets/cover-mega.svg",
+    banner: "assets/cover-mega.svg",
+    hook: {
+      en: "Our largest 11,000+ printable worksheets, coloring pages, and busy books library—covering ages 2 to 8 across every core skill.",
+      es: "Nuestra biblioteca más grande con más de 11,000 fichas, páginas para colorear y busy books para edades de 2 a 8 años."
+    },
+    forYouIf: {
+      en: [
+        "You want the biggest all-in-one printable library for home or school",
+        "You have multiple kids across ages 2–8",
+        "You want instant digital access at a one-time ₹99 price"
+      ],
+      es: [
+        "Quieres la biblioteca imprimible más completa para casa o escuela",
+        "Tienes varios peques de entre 2 y 8 años",
+        "Quieres acceso digital inmediato por un pago único de ₹99"
+      ]
+    },
+    tags: {
+      en: ["11,000+ Pages", "Worksheets", "Coloring", "Busy Books", "Ages 2–8", "A4 Ready"],
+      es: ["11,000+ Páginas", "Fichas", "Colorear", "Busy Books", "2–8 Años", "Formato A4"]
+    },
+    bonus: {
+      en: "Includes Seasonal Holiday Activity Packs!",
+      es: "¡Incluye packs de actividades de temporada!"
+    },
+    reviews: [
+      { author: "Rachel D.", rating: "★★★★★", text: "Massive library! Everything is neatly organized so I can print just what we need." }
+    ],
+    pdfName: "PaperNest-11000-Printable-Worksheets-A4.pdf"
+  },
+  {
+    id: "5-senses-preschool-science",
+    categories: ["science-brain"],
+    title: {
+      en: "5 Senses Preschool Science Bundle",
+      es: "Pack Ciencia: Los 5 Sentidos"
+    },
+    subtitle: {
+      en: "Preschool Science Activities • A4 PDF",
+      es: "Actividades de Ciencia Preescolar • A4"
+    },
+    price: { USD: 2.99, INR: 99 },
+    oldPrice: { USD: 7.99, INR: 299 },
+    cover: "assets/cover-science.svg",
+    banner: "assets/cover-science.svg",
+    hook: {
+      en: "Fun, hands-on preschool science worksheets exploring sight, sound, smell, taste, and touch through sorting and matching.",
+      es: "Divertidas fichas de ciencia preescolar para explorar la vista, el oído, el olfato, el gusto y el tacto jugando."
+    },
+    forYouIf: {
+      en: [
+        "Your curious preschooler loves nature and science topics",
+        "You want cut-and-sort 5 senses worksheets for home or classroom",
+        "You want ready-to-print A4 pages"
+      ],
+      es: [
+        "Tu peque curioso ama la naturaleza y la ciencia",
+        "Quieres fichas de recortar y clasificar sobre los 5 sentidos",
+        "Quieres páginas A4 listas para imprimir"
+      ]
+    },
+    tags: {
+      en: ["5 Senses", "Preschool Science", "Sorting", "Cut & Paste", "A4 Printable"],
+      es: ["5 Sentidos", "Ciencia Preescolar", "Clasificar", "Recortables", "Tamaño A4"]
+    },
+    bonus: {
+      en: "Includes Printable 'Little Scientist' Observation Sheet!",
+      es: "¡Incluye hoja de observación de 'Pequeño Científico'!"
+    },
+    reviews: [
+      { author: "Kavita N.", rating: "★★★★★", text: "My preschooler loved sorting the 5 senses pictures with glue!" }
+    ],
+    pdfName: "PaperNest-5-Senses-Science-A4.pdf"
+  },
+  {
+    id: "100-bird-coloring-pages",
+    categories: ["coloring"],
+    title: {
+      en: "100 Bird Coloring Pages for Kids",
+      es: "100 Páginas para Colorear Aves"
+    },
+    subtitle: {
+      en: "Printable PDF Activity Book • A4 Size",
+      es: "Libro de Actividades PDF • Tamaño A4"
+    },
+    price: { USD: 2.99, INR: 99 },
+    oldPrice: { USD: 9.99, INR: 399 },
+    cover: "assets/cover-animals.svg",
+    banner: "assets/cover-animals.svg",
+    hook: {
+      en: "100 charming bird coloring pages—owls, parrots, flamingos, robins, and songbirds—formatted for crisp A4 summer & weekend fun.",
+      es: "100 adorables páginas de aves para colorear—búhos, loros, flamencos y pajaritos—en formato A4."
+    },
+    forYouIf: {
+      en: [
+        "Your child loves nature, birds, and bright feather coloring",
+        "You want 100 clean, ink-friendly A4 pages for summer break",
+        "You want instant PDF delivery"
+      ],
+      es: [
+        "A tu peque le encantan las aves y la naturaleza",
+        "Quieres 100 páginas A4 limpias para vacaciones",
+        "Quieres entrega instantánea en PDF"
+      ]
+    },
+    tags: {
+      en: ["100 A4 Pages", "Birds & Nature", "Summer Fun", "Bold Outlines", "Instant PDF"],
+      es: ["100 Páginas A4", "Aves y Naturaleza", "Verano", "Líneas Gruesas", "PDF Instantáneo"]
+    },
+    bonus: {
+      en: "Includes 10 Backyard Bird-Spotting Checklist Cards!",
+      es: "¡Incluye 10 tarjetas para observar aves!"
+    },
+    reviews: [
+      { author: "Rohan G.", rating: "★★★★★", text: "So many cute birds—owls and parrots are my daughter's favorites." }
+    ],
+    pdfName: "PaperNest-100-Bird-Coloring-A4.pdf"
+  },
+  {
+    id: "90-brain-finger-gym",
+    categories: ["science-brain", "tracing-math"],
+    title: {
+      en: "90 Brain & Finger Gym Worksheets",
+      es: "90 Fichas de Gimnasia Cerebral"
+    },
+    subtitle: {
+      en: "Focus & Bilateral Coordination • A4 PDF",
+      es: "Concentración y Coordinación • PDF A4"
+    },
+    price: { USD: 2.99, INR: 99 },
+    oldPrice: { USD: 11.99, INR: 499 },
+    cover: "assets/cover-braingym.svg",
+    banner: "assets/cover-braingym.svg",
+    hook: {
+      en: "90 two-handed finger gym, symmetry tracing, and focus-building worksheets designed to boost concentration and fine-motor control.",
+      es: "90 fichas de gimnasia cerebral a dos manos, simetría y atención diseñadas para mejorar la concentración."
+    },
+    forYouIf: {
+      en: [
+        "You want to improve your child's focus and hand-eye coordination",
+        "You love Montessori-inspired bilateral brain gym exercises",
+        "You want crisp A4 sheets you can print again and again"
+      ],
+      es: [
+        "Quieres mejorar la concentración y coordinación ojo-mano",
+        "Te gustan los ejercicios bimanuales estilo Montessori",
+        "Quieres hojas A4 para imprimir una y otra vez"
+      ]
+    },
+    tags: {
+      en: ["90 A4 Pages", "Brain Gym", "Finger Gym", "Two-Hand Tracing", "Focus", "Montessori"],
+      es: ["90 Páginas A4", "Gimnasia Cerebral", "Dedos", "Trazo Bimanual", "Atención", "Montessori"]
+    },
+    bonus: {
+      en: "Includes a 14-Day Morning Brain Warmup Tracker!",
+      es: "¡Incluye calendario de calentamiento de 14 días!"
+    },
+    reviews: [
+      { author: "Ananya S.", rating: "★★★★★", text: "Awesome for calming kids down and building focus before homework." }
+    ],
+    pdfName: "PaperNest-90-Brain-Finger-Gym-A4.pdf"
   }
 ];
 
 window.ALL_PACKS_BUNDLE = {
   id: "complete-bundle",
-  categories: ["kids", "animals", "abc-vehicles", "adults"],
+  categories: ["coloring", "phonics-abc", "tracing-math", "bundles", "science-brain"],
   title: {
-    en: "Complete 6-Pack Coloring Bundle",
-    es: "Mega Bundle Completo (6 Packs)"
+    en: "Complete 13-Pack Printable Library",
+    es: "Biblioteca Completa (13 Packs)"
   },
   subtitle: {
-    en: "All 6 A4 packs (450+ pages) • Save 35%",
-    es: "Los 6 packs A4 (450+ páginas) • Ahorra 35%"
+    en: "All 13 A4 packs (22,000+ pages) • Save 60%",
+    es: "Los 13 packs A4 (22,000+ páginas) • Ahorra 60%"
   },
-  price: { USD: 24.99, INR: 1199 },
-  oldPrice: { USD: 36.94, INR: 1844 },
+  price: { USD: 14.99, INR: 499 },
+  oldPrice: { USD: 38.87, INR: 1287 },
   cover: "assets/cover-mega.svg",
   banner: "assets/cover-mega.svg",
   hook: {
-    en: "Get instant access to all 6 PaperNest A4 coloring & activity packs—over 450 printable pages for both kids (ages 3–6) and adults.",
-    es: "Accede al instante a los 6 packs A4 de PaperNest: más de 450 páginas imprimibles para niños (3–6 años) y adultos."
+    en: "Get instant access to all 13 PaperNest A4 printable packs—10,000+ coloring pages, 11,000+ worksheets, phonics, tracing, 5 senses science, birds, and brain gym.",
+    es: "Accede al instante a los 13 packs A4 de PaperNest: más de 10,000 páginas de colorear, 11,000+ fichas, fonética, trazos, ciencia y gimnasia cerebral."
   },
   forYouIf: {
     en: [
-      "You want an entire year of A4 coloring & activity pages ready to print anytime",
-      "You want packs for both kids (animals, dinos, trucks, ABCs) and adults (mandalas)",
-      "You want maximum 35% bundle savings instead of buying packs separately"
+      "You want every single PaperNest A4 pack in one instant download",
+      "You want coloring, phonics, tracing, math, science, and brain gym",
+      "You want maximum 60% savings (₹499 instead of ₹1,287)"
     ],
     es: [
-      "Quieres todo un año de páginas A4 listas para imprimir cuando quieras",
-      "Quieres packs para peques (animales, dinos, camiones, ABC) y adultos (mandalas)",
-      "Quieres el máximo ahorro del 35% en el paquete completo"
+      "Quieres todos los packs A4 de PaperNest en una sola descarga",
+      "Quieres colorear, fonética, trazos, mates, ciencia y gimnasia cerebral",
+      "Quieres el máximo ahorro del 60% (₹499 en lugar de ₹1,287)"
     ]
   },
   tags: {
-    en: ["All 6 Packs", "450+ A4 Pages", "Animals", "Dinosaurs", "Vehicles", "ABC & 123", "150-Page Pack", "Adult Mandalas", "Lifetime Reprints"],
-    es: ["Los 6 Packs", "450+ Páginas A4", "Animales", "Dinosaurios", "Vehículos", "ABC y 123", "Pack 150p", "Mandalas", "Uso Ilimitado"]
+    en: ["All 13 Packs", "22,000+ A4 Pages", "Coloring", "Phonics", "Tracing", "Busy Books", "Science", "Brain Gym"],
+    es: ["Los 13 Packs", "22,000+ Páginas A4", "Colorear", "Fonética", "Trazos", "Busy Books", "Ciencia", "Gimnasia Cerebral"]
   },
   bonus: {
-    en: "Includes EVERY pack bonus + Printable Gift Envelope Templates!",
+    en: "Includes EVERY pack bonus + Lifetime Reprints!",
     es: "¡Incluye TODOS los bonos de cada pack!"
   },
   reviews: [
-    { author: "Meera V.", rating: "★★★★★", text: "Bought the 6-pack bundle for our family—kids love the dinos & trucks and I love the mandalas." },
-    { author: "Rachel D.", rating: "★★★★★", text: "Best value by far. Saved us so much time and money." }
+    { author: "Meera V.", rating: "★★★★★", text: "Got all 13 packs for ₹499—best educational investment we've made all year." }
   ],
-  pdfName: "PaperNest-Complete-6-Pack-A4-Bundle.pdf"
+  pdfName: "PaperNest-Complete-13-Pack-Library-A4.pdf"
 };

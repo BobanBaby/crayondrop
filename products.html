@@ -21,10 +21,11 @@
 
     <div class="filter-pills" id="filter-pills" role="tablist" aria-label="Filter printable packs">
       <button type="button" class="filter-pill active" data-filter="all" data-i18n="filterAll">All</button>
-      <button type="button" class="filter-pill" data-filter="kids" data-i18n="filterKids">Kids (3–6)</button>
-      <button type="button" class="filter-pill" data-filter="animals" data-i18n="filterAnimals">Animals &amp; Dinos</button>
-      <button type="button" class="filter-pill" data-filter="abc-vehicles" data-i18n="filterAbc">ABC &amp; Vehicles</button>
-      <button type="button" class="filter-pill" data-filter="adults" data-i18n="filterAdults">Adults &amp; Teens</button>
+      <button type="button" class="filter-pill" data-filter="coloring" data-i18n="filterColoring">Coloring</button>
+      <button type="button" class="filter-pill" data-filter="phonics-abc" data-i18n="filterPhonics">Phonics &amp; ABC</button>
+      <button type="button" class="filter-pill" data-filter="tracing-math" data-i18n="filterTracing">Tracing &amp; Math</button>
+      <button type="button" class="filter-pill" data-filter="bundles" data-i18n="filterBundles">Mega Bundles</button>
+      <button type="button" class="filter-pill" data-filter="science-brain" data-i18n="filterScience">Science &amp; Brain Gym</button>
     </div>
 
     <section id="product-stack" class="product-stack"></section>
@@ -65,7 +66,10 @@
               <h2 class="product-card__title">${title}</h2>
               <p class="product-card__sub">${subtitle}</p>
               <div class="product-card__footer">
-                <div class="product-card__price">${price}</div>
+                <div>
+                  ${p.oldPrice ? `<span class="old-price" style="font-size: 13px; display: block;">${window.formatPrice(p.oldPrice)}</span>` : ""}
+                  <div class="product-card__price">${price}</div>
+                </div>
                 <a href="product.html?id=${p.id}" class="btn-card" data-i18n="learnMore">${window.t("learnMore")}</a>
               </div>
             </div>
