@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Your Printables Are Ready — PaperNest</title>
-  <link rel="icon" href="assets/papernest-logo.svg" type="image/svg+xml" />
+  <title>Your Printables Are Ready — CrayonDrop</title>
+  <link rel="icon" href="assets/crayondrop-logo.svg" type="image/svg+xml" />
   <link rel="stylesheet" href="css/styles.css" />
 </head>
 <body class="page-success">
   <main class="success-container">
     <a href="products.html" class="brand-avatar" style="margin: 0 auto 14px;">
-      <img src="assets/papernest-logo.svg" alt="PaperNest Mascot" />
+      <img src="assets/crayondrop-logo.svg" alt="CrayonDrop Mascot" />
     </a>
 
     <div class="success-card">
@@ -98,10 +98,10 @@
       const params = new URLSearchParams(window.location.search);
       const productId = params.get("product");
       const prod = window.PRODUCTS.find((p) => p.id === productId);
-      const fileName = prod ? prod.pdfName : "PaperNest-10-Free-Worksheets.txt";
+      const fileName = prod ? prod.pdfName : "CrayonDrop-10-Free-Worksheets.txt";
 
       const sampleContent =
-        "PAPERNEST PRINTABLES — SAMPLE DELIVERY\n" +
+        "CRAYONDROP PRINTABLES — SAMPLE DELIVERY\n" +
         "=======================================\n\n" +
         "Item: " + (prod ? prod.title.en : "10 Free Printable Worksheets (Ages 3-6)") + "\n" +
         "Recipient: " + (sessionStorage.getItem("tr_lead_email") || "Customer") + "\n\n" +

@@ -6,8 +6,8 @@
  */
 
 window.STORE_CONFIG = {
-  brandHandle: "papernest_kids",
-  brandName: "PaperNest Printables",
+  brandHandle: "crayondrop",
+  brandName: "CrayonDrop",
   copyrightYear: "2026",
   socialLinks: {
     instagram: "https://instagram.com/",
@@ -63,7 +63,7 @@ window.PRODUCTS = [
     reviews: [
       { author: "Maya R.", rating: "★★★★★", text: "Unbelievable collection for ₹99! Both my kids and I use it every weekend." }
     ],
-    pdfName: "PaperNest-10000-Coloring-Mega-Bundle-A4.pdf"
+    pdfName: "CrayonDrop-10000-Coloring-Mega-Bundle-A4.pdf"
   },
   {
     id: "400-kids-learning-activities",
@@ -107,7 +107,7 @@ window.PRODUCTS = [
     reviews: [
       { author: "Priya S.", rating: "★★★★★", text: "400+ activities for ₹99 is a steal. Prints super cleanly on A4." }
     ],
-    pdfName: "PaperNest-400-Kids-Learning-Activities-A4.pdf"
+    pdfName: "CrayonDrop-400-Kids-Learning-Activities-A4.pdf"
   },
   {
     id: "kids-educational-printables-bundle",
@@ -151,7 +151,7 @@ window.PRODUCTS = [
     reviews: [
       { author: "Arjun M.", rating: "★★★★★", text: "The busy book pages kept my toddler engaged for an hour straight." }
     ],
-    pdfName: "PaperNest-Kids-Educational-Printables-A4.pdf"
+    pdfName: "CrayonDrop-Kids-Educational-Printables-A4.pdf"
   },
   {
     id: "kids-activities-mega-bundle",
@@ -195,7 +195,7 @@ window.PRODUCTS = [
     reviews: [
       { author: "Claire T.", rating: "★★★★★", text: "Everything we need for preschool prep in one clean bundle." }
     ],
-    pdfName: "PaperNest-Kids-Activities-Mega-Bundle-A4.pdf"
+    pdfName: "CrayonDrop-Kids-Activities-Mega-Bundle-A4.pdf"
   },
   {
     id: "printable-phonics-workbook",
@@ -239,7 +239,7 @@ window.PRODUCTS = [
     reviews: [
       { author: "Neha P.", rating: "★★★★★", text: "My 5-year-old started blending CVC words in just two weeks!" }
     ],
-    pdfName: "PaperNest-Phonics-Workbook-A4.pdf"
+    pdfName: "CrayonDrop-Phonics-Workbook-A4.pdf"
   },
   {
     id: "preschool-kindergarten-600-pages",
@@ -283,7 +283,7 @@ window.PRODUCTS = [
     reviews: [
       { author: "Sophia L.", rating: "★★★★★", text: "600 pages for ₹99! We've barely scratched the surface and my daughter loves it." }
     ],
-    pdfName: "PaperNest-Preschool-600-Pages-A4.pdf"
+    pdfName: "CrayonDrop-Preschool-600-Pages-A4.pdf"
   },
   {
     id: "500-tracing-worksheets",
@@ -327,7 +327,7 @@ window.PRODUCTS = [
     reviews: [
       { author: "Daniel K.", rating: "★★★★★", text: "Helped my 4-year-old's handwriting improve noticeably in a month." }
     ],
-    pdfName: "PaperNest-500-Tracing-Worksheets-A4.pdf"
+    pdfName: "CrayonDrop-500-Tracing-Worksheets-A4.pdf"
   },
   {
     id: "printable-matching-50",
@@ -371,7 +371,7 @@ window.PRODUCTS = [
     reviews: [
       { author: "Hannah W.", rating: "★★★★★", text: "Super clean, easy to understand without needing to read instructions." }
     ],
-    pdfName: "PaperNest-50-Matching-Worksheets-A4.pdf"
+    pdfName: "CrayonDrop-50-Matching-Worksheets-A4.pdf"
   },
   {
     id: "phonics-abc-alphabet-tracing",
@@ -415,7 +415,7 @@ window.PRODUCTS = [
     reviews: [
       { author: "Meera V.", rating: "★★★★★", text: "Great pairing of phonics and writing practice on every page." }
     ],
-    pdfName: "PaperNest-Phonics-ABC-Tracing-A4.pdf"
+    pdfName: "CrayonDrop-Phonics-ABC-Tracing-A4.pdf"
   },
   {
     id: "11000-printable-worksheets-bundle",
@@ -459,7 +459,7 @@ window.PRODUCTS = [
     reviews: [
       { author: "Rachel D.", rating: "★★★★★", text: "Massive library! Everything is neatly organized so I can print just what we need." }
     ],
-    pdfName: "PaperNest-11000-Printable-Worksheets-A4.pdf"
+    pdfName: "CrayonDrop-11000-Printable-Worksheets-A4.pdf"
   },
   {
     id: "5-senses-preschool-science",
@@ -503,7 +503,7 @@ window.PRODUCTS = [
     reviews: [
       { author: "Kavita N.", rating: "★★★★★", text: "My preschooler loved sorting the 5 senses pictures with glue!" }
     ],
-    pdfName: "PaperNest-5-Senses-Science-A4.pdf"
+    pdfName: "CrayonDrop-5-Senses-Science-A4.pdf"
   },
   {
     id: "100-bird-coloring-pages",
@@ -547,7 +547,7 @@ window.PRODUCTS = [
     reviews: [
       { author: "Rohan G.", rating: "★★★★★", text: "So many cute birds—owls and parrots are my daughter's favorites." }
     ],
-    pdfName: "PaperNest-100-Bird-Coloring-A4.pdf"
+    pdfName: "CrayonDrop-100-Bird-Coloring-A4.pdf"
   },
   {
     id: "90-brain-finger-gym",
@@ -591,7 +591,7 @@ window.PRODUCTS = [
     reviews: [
       { author: "Ananya S.", rating: "★★★★★", text: "Awesome for calming kids down and building focus before homework." }
     ],
-    pdfName: "PaperNest-90-Brain-Finger-Gym-A4.pdf"
+    pdfName: "CrayonDrop-90-Brain-Finger-Gym-A4.pdf"
   }
 ];
 
@@ -611,17 +611,17 @@ window.ALL_PACKS_BUNDLE = {
   cover: "assets/products/11000-printable-worksheets-bundle.png",
   banner: "assets/products/11000-printable-worksheets-bundle.png",
   hook: {
-    en: "Get instant access to all 13 PaperNest A4 printable packs—10,000+ coloring pages, 11,000+ worksheets, phonics, tracing, 5 senses science, birds, and brain gym.",
-    es: "Accede al instante a los 13 packs A4 de PaperNest: más de 10,000 páginas de colorear, 11,000+ fichas, fonética, trazos, ciencia y gimnasia cerebral."
+    en: "Get instant access to all 13 CrayonDrop A4 printable packs—10,000+ coloring pages, 11,000+ worksheets, phonics, tracing, 5 senses science, birds, and brain gym.",
+    es: "Accede al instante a los 13 packs A4 de CrayonDrop: más de 10,000 páginas de colorear, 11,000+ fichas, fonética, trazos, ciencia y gimnasia cerebral."
   },
   forYouIf: {
     en: [
-      "You want every single PaperNest A4 pack in one instant download",
+      "You want every single CrayonDrop A4 pack in one instant download",
       "You want coloring, phonics, tracing, math, science, and brain gym",
       "You want maximum 60% savings (₹499 instead of ₹1,287)"
     ],
     es: [
-      "Quieres todos los packs A4 de PaperNest en una sola descarga",
+      "Quieres todos los packs A4 de CrayonDrop en una sola descarga",
       "Quieres colorear, fonética, trazos, mates, ciencia y gimnasia cerebral",
       "Quieres el máximo ahorro del 60% (₹499 en lugar de ₹1,287)"
     ]
@@ -637,5 +637,5 @@ window.ALL_PACKS_BUNDLE = {
   reviews: [
     { author: "Meera V.", rating: "★★★★★", text: "Got all 13 packs for ₹499—best educational investment we've made all year." }
   ],
-  pdfName: "PaperNest-Complete-13-Pack-Library-A4.pdf"
+  pdfName: "CrayonDrop-Complete-13-Pack-Library-A4.pdf"
 };

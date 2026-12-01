@@ -217,8 +217,8 @@
     nav.innerHTML = `
       <div class="site-nav__inner">
         <a href="index.html" class="nav-brand">
-          <img src="assets/papernest-logo.svg" alt="PaperNest" class="nav-brand__logo" />
-          <span class="nav-brand__name">PaperNest</span>
+          <img src="assets/crayondrop-logo.svg" alt="CrayonDrop" class="nav-brand__logo" />
+          <span class="nav-brand__name">CrayonDrop</span>
         </a>
         <nav class="nav-links" aria-label="Main navigation">
           <a href="index.html" data-i18n="navFree" class="${path.endsWith("index.html") || path === "/" ? "active" : ""}">Free Pack</a>
