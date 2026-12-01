@@ -144,24 +144,42 @@
   };
 
   window.renderFloatingControls = function () {
-    if (document.querySelector(".floating-controls")) return;
-    const wrap = document.createElement("div");
-    wrap.className = "floating-controls";
-    wrap.innerHTML = `
-      <div class="pill-toggle" aria-label="Currency switcher">
-        <button type="button" data-cur-btn="INR">₹</button>
-        <button type="button" data-cur-btn="USD">$</button>
-      </div>
-      <div class="pill-toggle" aria-label="Language switcher">
-        <button type="button" data-lang-btn="en">EN</button>
-        <button type="button" data-lang-btn="es">ES</button>
+    // Controls are now rendered inside the sticky navbar
+  };
+
+  window.renderNavbar = function () {
+    if (document.querySelector(".site-nav")) return;
+    const path = window.location.pathname;
+    const nav = document.createElement("header");
+    nav.className = "site-nav";
+    nav.innerHTML = `
+      <div class="site-nav__inner">
+        <a href="index.html" class="nav-brand">
+          <img src="assets/papernest-logo.svg" alt="PaperNest" class="nav-brand__logo" />
+          <span class="nav-brand__name">PaperNest</span>
+        </a>
+        <nav class="nav-links" aria-label="Main navigation">
+          <a href="index.html" class="${path.endsWith("index.html") || path === "/" ? "active" : ""}">Free Pack</a>
+          <a href="products.html" class="${path.endsWith("products.html") ? "active" : ""}">Shop All</a>
+          <a href="product.html?id=complete-bundle" class="${window.location.search.includes("complete-bundle") ? "active" : ""}">Mega Bundle</a>
+        </nav>
+        <div class="nav-controls">
+          <div class="pill-toggle" aria-label="Currency switcher">
+            <button type="button" data-cur-btn="INR">₹</button>
+            <button type="button" data-cur-btn="USD">$</button>
+          </div>
+          <div class="pill-toggle" aria-label="Language switcher">
+            <button type="button" data-lang-btn="en">EN</button>
+            <button type="button" data-lang-btn="es">ES</button>
+          </div>
+        </div>
       </div>
     `;
-    document.body.appendChild(wrap);
-    wrap.querySelectorAll("[data-lang-btn]").forEach((btn) => {
+    document.body.prepend(nav);
+    nav.querySelectorAll("[data-lang-btn]").forEach((btn) => {
       btn.addEventListener("click", () => window.setLang(btn.dataset.langBtn));
     });
-    wrap.querySelectorAll("[data-cur-btn]").forEach((btn) => {
+    nav.querySelectorAll("[data-cur-btn]").forEach((btn) => {
       btn.addEventListener("click", () => window.setCurrency(btn.dataset.curBtn));
     });
   };
@@ -204,7 +222,7 @@
   };
 
   document.addEventListener("DOMContentLoaded", () => {
-    window.renderFloatingControls();
+    window.renderNavbar();
     window.renderFooter();
     window.applyTranslations();
   });

@@ -8,58 +8,84 @@
 </head>
 <body>
   <main class="home-main">
-    <header class="brand-header">
-      <a href="products.html" class="brand-avatar" aria-label="Browse all printables">
-        <img src="assets/papernest-logo.svg" alt="PaperNest Mascot" />
-      </a>
-      <h1 class="brand-handle">papernest_kids</h1>
-    </header>
+    <section class="hero-split">
+      <div>
+        <span class="eyebrow-pill">✨ Screen-Free Fun for Ages 3–6</span>
+        <h2 class="home-hero-title" data-i18n="heroTitle">Get 10 Free Printable Worksheets for Ages 3–6</h2>
 
-    <h2 class="home-hero-title" data-i18n="heroTitle">Get 10 Free Printable Worksheets for <span style="white-space: nowrap;">Ages 3–6</span></h2>
+        <ul class="check-list">
+          <li>
+            <svg class="check-icon" viewBox="0 0 24 24" fill="none">
+              <circle cx="12" cy="12" r="11" fill="#1D8A73" />
+              <path d="M7.5 12.2L10.5 15.2L16.5 9.2" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+            <span data-i18n="bullet1">Develop Handwriting &amp; Scissor Skills</span>
+          </li>
+          <li>
+            <svg class="check-icon" viewBox="0 0 24 24" fill="none">
+              <circle cx="12" cy="12" r="11" fill="#1D8A73" />
+              <path d="M7.5 12.2L10.5 15.2L16.5 9.2" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+            <span data-i18n="bullet2">Learn Numbers, Colors, Shapes</span>
+          </li>
+        </ul>
 
-    <ul class="check-list check-list--hero">
-      <li>
-        <svg class="check-icon" viewBox="0 0 24 24" fill="none">
-          <circle cx="12" cy="12" r="11" fill="#2A8C7A" />
-          <path d="M7.5 12.2L10.5 15.2L16.5 9.2" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
-        </svg>
-        <span data-i18n="bullet1">Develop Handwriting &amp; Scissor Skills</span>
-      </li>
-      <li>
-        <svg class="check-icon" viewBox="0 0 24 24" fill="none">
-          <circle cx="12" cy="12" r="11" fill="#2A8C7A" />
-          <path d="M7.5 12.2L10.5 15.2L16.5 9.2" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
-        </svg>
-        <span data-i18n="bullet2">Learn Numbers, Colors, Shapes</span>
-      </li>
-    </ul>
+        <section class="optin-box">
+          <form id="lead-form" class="form-stack" novalidate>
+            <input id="lead-name" class="input-pill" type="text" placeholder="What's your name?" data-i18n-placeholder="namePlaceholder" required />
+            <div id="err-name" class="error-hint" data-i18n="errName">Please enter your name.</div>
 
-    <section class="optin-box">
-      <form id="lead-form" class="form-stack" novalidate>
-        <input id="lead-name" class="input-pill" type="text" placeholder="What's your name?" data-i18n-placeholder="namePlaceholder" required />
-        <div id="err-name" class="error-hint" data-i18n="errName">Please enter your name.</div>
+            <input id="lead-email" class="input-pill" type="email" placeholder="Enter your email address" data-i18n-placeholder="emailPlaceholder" required />
+            <div id="err-email" class="error-hint" data-i18n="errEmail">Please enter a valid email address.</div>
 
-        <input id="lead-email" class="input-pill" type="email" placeholder="Enter your email address" data-i18n-placeholder="emailPlaceholder" required />
-        <div id="err-email" class="error-hint" data-i18n="errEmail">Please enter a valid email address.</div>
+            <button type="submit" class="btn-primary" data-i18n="sendFreeBtn">Send me free worksheets</button>
+          </form>
 
-        <button type="submit" class="btn-primary" data-i18n="sendFreeBtn">Send me free worksheets</button>
-      </form>
+          <p class="consent-note">
+            <span data-i18n="consentPrefix">By clicking the button, you agree to our </span>
+            <a href="privacy-policy.html" data-i18n="privacyLink">Privacy and Data Processing Policy</a>
+          </p>
+        </section>
 
-      <p class="consent-note">
-        <span data-i18n="consentPrefix">By clicking the button, you agree to our </span>
-        <a href="privacy-policy.html" data-i18n="privacyLink">Privacy and Data Processing Policy</a>
-      </p>
+        <a href="products.html" class="browse-catalog-link" data-i18n="browseCatalog">Browse all printable packs →</a>
+      </div>
+
+      <div class="hero-visual-card">
+        <div class="showcase-wrapper">
+          <img src="assets/hero-worksheets.svg" alt="10 Free Printable Worksheets Preview" />
+          <div class="showcase-badge">
+            <span>10</span>
+            <small data-i18n="tenPages">pages</small>
+          </div>
+        </div>
+        <div class="trust-strip">
+          <span class="trust-chip">Instant PDF</span>
+          <span class="trust-chip">A4 &amp; US Letter</span>
+          <span class="trust-chip">Print Unlimited</span>
+        </div>
+      </div>
     </section>
 
-    <a href="products.html" class="browse-catalog-link" data-i18n="browseCatalog">Browse all printable packs →</a>
-
-    <div class="showcase-wrapper">
-      <img src="assets/hero-worksheets.svg" alt="10 Free Printable Worksheets Preview" />
-      <div class="showcase-badge">
-        <span>10</span>
-        <small data-i18n="tenPages">pages</small>
+    <section class="steps-section" aria-label="How PaperNest works">
+      <h2 class="steps-title">Print &amp; Play in 3 Easy Steps</h2>
+      <div class="steps-grid">
+        <div class="step-card">
+          <span class="step-num">1</span>
+          <h3>Grab Your Pack</h3>
+          <p>Start with 10 free sample worksheets or pick a themed activity pack for ages 3–6.</p>
+        </div>
+        <div class="step-card">
+          <span class="step-num">2</span>
+          <h3>Instant Inbox Delivery</h3>
+          <p>Receive high-resolution PDF files in seconds—no shipping delays or waiting.</p>
+        </div>
+        <div class="step-card">
+          <span class="step-num">3</span>
+          <h3>Print Anytime</h3>
+          <p>Print at home as many times as you like for quiet mornings, travel, or homeschooling.</p>
+        </div>
       </div>
-    </div>
+    </section>
   </main>
 
   <footer id="site-footer"></footer>
