@@ -87,7 +87,7 @@
   };
 
   window.getCurrency = function () {
-    return localStorage.getItem("tr_currency") || "USD";
+    return localStorage.getItem("tr_currency") || "INR";
   };
 
   window.formatPrice = function (priceObj) {
@@ -149,8 +149,8 @@
     wrap.className = "floating-controls";
     wrap.innerHTML = `
       <div class="pill-toggle" aria-label="Currency switcher">
-        <button type="button" data-cur-btn="USD">$</button>
         <button type="button" data-cur-btn="INR">₹</button>
+        <button type="button" data-cur-btn="USD">$</button>
       </div>
       <div class="pill-toggle" aria-label="Language switcher">
         <button type="button" data-lang-btn="en">EN</button>
