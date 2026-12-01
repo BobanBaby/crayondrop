@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 400" fill="none">
+  <rect width="280" height="400" rx="16" fill="#F5F3FF"/>
+  <text x="140" y="60" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="21" font-weight="800" fill="#0F172A">MINDFUL</text>
+  <text x="140" y="86" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="15" font-weight="700" fill="#6D28D9">MANDALAS</text>
+  <text x="140" y="109" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="11" font-weight="600" fill="#475569">80+ A4 Adults &amp; Teens</text>
+  <rect x="44" y="136" width="192" height="170" rx="12" fill="#FFFFFF" stroke="#DDD6FE" stroke-width="2.5"/>
+  <!-- Geometric mandala -->
+  <circle cx="140" cy="221" r="56" stroke="#6D28D9" stroke-width="2.2" fill="#FAF5FF"/>
+  <circle cx="140" cy="221" r="40" stroke="#0F172A" stroke-width="2" fill="#FFFFFF"/>
+  <circle cx="140" cy="221" r="22" stroke="#F59E0B" stroke-width="2.2" fill="#FEF3C7"/>
+  <circle cx="140" cy="221" r="8" fill="#6D28D9"/>
+  <path d="M140 165 L140 277 M84 221 L196 221 M100 181 L180 261 M180 181 L100 261" stroke="#0F172A" stroke-width="1.5" opacity="0.5"/>
+  <rect x="64" y="334" width="152" height="32" rx="16" fill="#6D28D9"/>
+  <text x="140" y="355" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">80+ A4 PAGES</text>
+</svg>

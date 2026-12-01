@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 400" fill="none">
+  <rect width="280" height="400" rx="16" fill="#ECFDF5"/>
+  <text x="140" y="60" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="22" font-weight="800" fill="#0F172A">DINOSAUR</text>
+  <text x="140" y="86" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="14" font-weight="700" fill="#059669">COLORING PACK</text>
+  <text x="140" y="109" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="11" font-weight="600" fill="#475569">50+ A4 Printable Pages</text>
+  <rect x="44" y="136" width="192" height="170" rx="12" fill="#FFFFFF" stroke="#A7F3D0" stroke-width="2.5"/>
+  <!-- Cute friendly dino outline -->
+  <path d="M98 258 C94 218 112 184 146 184 C166 184 180 196 180 212 C180 222 172 228 162 228 L154 228 L154 258 L138 258 L138 242 L118 242 L118 258 Z" fill="#D1FAE5" stroke="#0F172A" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M126 186 L132 174 L138 184 M144 184 L150 172 L156 186" stroke="#0F172A" stroke-width="2.5" stroke-linejoin="round" fill="#F59E0B"/>
+  <circle cx="162" cy="204" r="3.5" fill="#0F172A"/>
+  <path d="M164 215 Q170 218 175 214" stroke="#0F172A" stroke-width="2" stroke-linecap="round"/>
+  <rect x="64" y="334" width="152" height="32" rx="16" fill="#059669"/>
+  <text x="140" y="355" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">50+ A4 PAGES</text>
+</svg>

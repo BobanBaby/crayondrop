@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 400" fill="none">
+  <rect width="280" height="400" rx="16" fill="#EFF6FF"/>
+  <text x="140" y="58" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="21" font-weight="800" fill="#0F172A">COLORING</text>
+  <text x="140" y="84" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="16" font-weight="800" fill="#2563EB">MEGA PACK</text>
+  <text x="140" y="108" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="11" font-weight="600" fill="#475569">150 A4 Pages • Kids Bestseller</text>
+  <rect x="34" y="140" width="94" height="128" rx="8" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="2" transform="rotate(-7 81 204)"/>
+  <rect x="148" y="140" width="94" height="128" rx="8" fill="#FFFFFF" stroke="#FDE68A" stroke-width="2" transform="rotate(7 195 204)"/>
+  <rect x="86" y="150" width="108" height="148" rx="10" fill="#FFFFFF" stroke="#2563EB" stroke-width="2.5"/>
+  <!-- Cute sun + rainbow + star -->
+  <circle cx="140" cy="196" r="20" fill="#FEF3C7" stroke="#0F172A" stroke-width="2.5"/>
+  <path d="M104 256 A36 36 0 0 1 176 256" stroke="#F59E0B" stroke-width="6" stroke-linecap="round" fill="none"/>
+  <path d="M114 256 A26 26 0 0 1 166 256" stroke="#2563EB" stroke-width="6" stroke-linecap="round" fill="none"/>
+  <rect x="64" y="334" width="152" height="32" rx="16" fill="#F59E0B"/>
+  <text x="140" y="355" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">150 A4 PAGES</text>
+</svg>
