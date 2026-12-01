@@ -100,11 +100,12 @@ input {
 .site-nav__inner {
   max-width: 1040px;
   margin: 0 auto;
-  padding: 12px 20px;
+  padding: 10px 16px;
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 14px;
+  gap: 10px 14px;
 }
 
 .nav-brand {
@@ -127,24 +128,45 @@ input {
 }
 
 .nav-links {
-  display: none;
+  order: 3;
+  width: 100%;
+  display: flex;
   align-items: center;
-  gap: 22px;
+  justify-content: center;
+  gap: 8px;
+  padding-top: 6px;
+  border-top: 1px solid var(--bg-border-soft);
 }
 
 @media (min-width: 720px) {
+  .site-nav__inner {
+    padding: 12px 20px;
+    flex-wrap: nowrap;
+  }
+
   .nav-links {
-    display: flex;
+    order: 0;
+    width: auto;
+    gap: 18px;
+    padding-top: 0;
+    border-top: none;
   }
 }
 
 .nav-links a {
-  font-size: 14px;
+  font-size: 13px;
   font-weight: 600;
   color: var(--ink-muted);
-  padding: 6px 10px;
+  padding: 5px 10px;
   border-radius: 8px;
   transition: color 0.15s ease, background-color 0.15s ease;
+}
+
+@media (min-width: 720px) {
+  .nav-links a {
+    font-size: 14px;
+    padding: 6px 10px;
+  }
 }
 
 .nav-links a:hover,
@@ -1410,6 +1432,58 @@ input {
 .lightbox-caption {
   font-size: 14px;
   font-weight: 600;
+  color: var(--ink-muted);
+}
+
+/* ==========================================================================
+   Product Page FAQ Accordion
+   ========================================================================== */
+
+.faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.faq-item {
+  background: var(--bg-home);
+  border: 1px solid var(--bg-border-soft);
+  border-radius: 12px;
+  padding: 12px 14px;
+}
+
+.faq-item summary {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--ink);
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-item summary::after {
+  content: "+";
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--green);
+}
+
+.faq-item[open] summary::after {
+  content: "−";
+}
+
+.faq-item p {
+  margin-top: 8px;
+  font-size: 13px;
+  line-height: 1.5;
   color: var(--ink-muted);
 }
 

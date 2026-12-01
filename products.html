@@ -4,22 +4,27 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>PaperNest — Printable Activity Packs</title>
+  <meta name="description" content="Browse PaperNest printable activity packs, math games, I SPY, and science books for ages 3–6." />
+  <meta property="og:title" content="PaperNest — Printable Activity Packs" />
+  <meta property="og:description" content="Instant PDF downloads for screen-free learning. A4 & US Letter ready." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="assets/papernest-logo.svg" type="image/svg+xml" />
   <link rel="stylesheet" href="css/styles.css" />
 </head>
 <body class="page-catalog">
   <main class="catalog-main">
     <section class="catalog-hero">
-      <span class="eyebrow-pill">Instant PDF Downloads • A4 &amp; US Letter</span>
-      <h1>Printable Activity Packs</h1>
-      <p>Screen-free learning games, crafts, and early math packs designed for curious kids ages 3–6.</p>
+      <span class="eyebrow-pill" data-i18n="catalogEyebrow">Instant PDF Downloads • A4 &amp; US Letter</span>
+      <h1 data-i18n="catalogTitle">Printable Activity Packs</h1>
+      <p data-i18n="catalogSubtitle">Screen-free learning games, crafts, and early math packs designed for curious kids ages 3–6.</p>
     </section>
 
     <div class="filter-pills" id="filter-pills" role="tablist" aria-label="Filter printable packs">
-      <button type="button" class="filter-pill active" data-filter="all">All</button>
-      <button type="button" class="filter-pill" data-filter="ages-3-4">Ages 3–4</button>
-      <button type="button" class="filter-pill" data-filter="ages-4-6">Ages 4–6</button>
-      <button type="button" class="filter-pill" data-filter="math">Math &amp; Logic</button>
-      <button type="button" class="filter-pill" data-filter="crafts">Science &amp; Crafts</button>
+      <button type="button" class="filter-pill active" data-filter="all" data-i18n="filterAll">All</button>
+      <button type="button" class="filter-pill" data-filter="ages-3-4" data-i18n="filter34">Ages 3–4</button>
+      <button type="button" class="filter-pill" data-filter="ages-4-6" data-i18n="filter46">Ages 4–6</button>
+      <button type="button" class="filter-pill" data-filter="math" data-i18n="filterMath">Math &amp; Logic</button>
+      <button type="button" class="filter-pill" data-filter="crafts" data-i18n="filterCrafts">Science &amp; Crafts</button>
     </div>
 
     <section id="product-stack" class="product-stack"></section>
@@ -73,7 +78,7 @@
         const bTitle = bundle.title[lang] || bundle.title.en;
         const bDesc = bundle.subtitle[lang] || bundle.subtitle.en;
         document.getElementById("bundle-highlight").innerHTML = `
-          <span class="bundle-ribbon">Best Value • Save 35%</span>
+          <span class="bundle-ribbon" data-i18n="bundleRibbon">${window.t("bundleRibbon")}</span>
           <div class="bundle-card__row">
             <div>
               <h2 class="bundle-card__title">${bTitle}</h2>
@@ -84,7 +89,7 @@
               <strong>${window.formatPrice(bundle.price)}</strong>
             </div>
           </div>
-          <a href="product.html?id=${bundle.id}" class="btn-primary" style="height: 46px; font-size: 15px;">Get All 6 Packs Bundle</a>
+          <a href="product.html?id=${bundle.id}" class="btn-primary" style="height: 46px; font-size: 15px;" data-i18n="bundleCta">${window.t("bundleCta")}</a>
         `;
       }
     }
