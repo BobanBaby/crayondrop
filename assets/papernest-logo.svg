@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
-  <!-- Soft pastel nest / hill -->
-  <path d="M22 86 C36 74 84 74 98 86 C86 96 34 96 22 86 Z" fill="#F6E6B4" stroke="#1B1712" stroke-width="2.2" stroke-linejoin="round"/>
+  <!-- Soft sunshine nest / hill -->
+  <path d="M22 86 C36 74 84 74 98 86 C86 96 34 96 22 86 Z" fill="#FEF3C7" stroke="#0F172A" stroke-width="2.2" stroke-linejoin="round"/>
   <!-- Folded paper sheet -->
-  <rect x="34" y="28" width="52" height="58" rx="8" fill="#FFFFFF" stroke="#1B1712" stroke-width="2.2"/>
-  <path d="M72 28 L86 42 L72 42 Z" fill="#E6DFCE" stroke="#1B1712" stroke-width="2" stroke-linejoin="round"/>
-  <!-- Cute teal paper bird / craft shapes on page -->
-  <circle cx="52" cy="52" r="11" fill="#2A8C7A"/>
-  <path d="M60 48 L70 51 L60 55 Z" fill="#F26B3A"/>
+  <rect x="34" y="28" width="52" height="58" rx="8" fill="#FFFFFF" stroke="#0F172A" stroke-width="2.2"/>
+  <path d="M72 28 L86 42 L72 42 Z" fill="#DBEAFE" stroke="#0F172A" stroke-width="2" stroke-linejoin="round"/>
+  <!-- Cute sky-blue paper bird emblem -->
+  <circle cx="52" cy="52" r="11" fill="#2563EB"/>
+  <path d="M60 48 L70 51 L60 55 Z" fill="#F59E0B"/>
   <circle cx="55" cy="49" r="1.8" fill="#FFFFFF"/>
-  <!-- Coral star & crayon lines -->
-  <path d="M44 71 H74" stroke="#F26B3A" stroke-width="3" stroke-linecap="round"/>
-  <path d="M44 78 H64" stroke="#2A8C7A" stroke-width="3" stroke-linecap="round" opacity="0.65"/>
+  <!-- Marigold & sky crayon lines -->
+  <path d="M44 71 H74" stroke="#F59E0B" stroke-width="3" stroke-linecap="round"/>
+  <path d="M44 78 H64" stroke="#2563EB" stroke-width="3" stroke-linecap="round" opacity="0.65"/>
 </svg>

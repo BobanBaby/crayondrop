@@ -5,24 +5,24 @@
 @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap');
 
 :root {
-  --bg-home: #fcfbf7;
-  --bg-catalog: #fcfbf7;
+  --bg-home: #f8fafc;
+  --bg-catalog: #f8fafc;
   --bg-white: #ffffff;
-  --bg-card: #f3efe4;
-  --bg-badge: #f8e8be;
-  --bg-border-soft: #e7e2d5;
+  --bg-card: #f1f5f9;
+  --bg-badge: #fef3c7;
+  --bg-border-soft: #e2e8f0;
 
-  --green: #1d8a73;
-  --green-hover: #17725f;
-  --green-lip: #115748;
+  --green: #2563eb;
+  --green-hover: #1d4ed8;
+  --green-lip: #1e40af;
 
-  --orange: #f0643b;
-  --orange-soft: #fff2ec;
+  --orange: #f59e0b;
+  --orange-soft: #fffbeb;
 
-  --ink: #182230;
-  --ink-muted: #546070;
-  --ink-old-price: #9aa3af;
-  --brand-border: #1d8a73;
+  --ink: #0f172a;
+  --ink-muted: #475569;
+  --ink-old-price: #94a3b8;
+  --brand-border: #2563eb;
   --error: #e53935;
 
   --radius-sm: 8px;
@@ -30,7 +30,7 @@
   --radius-lg: 18px;
   --radius-pill: 999px;
 
-  --shadow-soft: 0 10px 30px rgba(24, 34, 48, 0.06);
+  --shadow-soft: 0 10px 30px rgba(15, 23, 42, 0.06);
   --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
 }
 
@@ -92,7 +92,7 @@ input {
   position: sticky;
   top: 0;
   z-index: 1000;
-  background: rgba(252, 251, 247, 0.92);
+  background: rgba(248, 250, 252, 0.92);
   backdrop-filter: blur(10px);
   border-bottom: 1px solid var(--bg-border-soft);
 }
@@ -150,7 +150,7 @@ input {
 .nav-links a:hover,
 .nav-links a.active {
   color: var(--green);
-  background: rgba(29, 138, 115, 0.08);
+  background: rgba(37, 99, 235, 0.08);
 }
 
 .nav-controls {
@@ -416,7 +416,7 @@ input {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  background: #ebf5f2;
+  background: #eff6ff;
   color: var(--green);
   font-size: 13px;
   font-weight: 700;
@@ -492,17 +492,17 @@ input {
   color: var(--green);
   padding: 8px 16px;
   border-radius: var(--radius-pill);
-  background: #ebf5f2;
+  background: #eff6ff;
   transition: background-color 0.15s ease;
 }
 
 .browse-catalog-link:hover {
-  background: #dceee8;
+  background: #dbeafe;
 }
 
 .hero-visual-card {
   position: relative;
-  background: linear-gradient(145deg, #ebf5f2 0%, #fff4e8 100%);
+  background: linear-gradient(145deg, #eff6ff 0%, #fef3c7 100%);
   border: 1px solid var(--bg-border-soft);
   border-radius: 24px;
   padding: 28px 20px 22px;
@@ -608,7 +608,7 @@ input {
   width: 30px;
   height: 30px;
   border-radius: 50%;
-  background: #ebf5f2;
+  background: #eff6ff;
   color: var(--green);
   font-size: 14px;
   font-weight: 800;
@@ -730,7 +730,7 @@ input {
 
 .badge-digital {
   display: inline-block;
-  background-color: #ebf5f2;
+  background-color: #eff6ff;
   color: var(--green);
   font-size: 12px;
   font-weight: 700;
@@ -1289,7 +1289,7 @@ input {
 
 .bundle-card {
   margin-top: 22px;
-  background: linear-gradient(135deg, #fff5ee 0%, #f6e6b4 100%);
+  background: linear-gradient(135deg, #fffbeb 0%, #dbeafe 100%);
   border: 2px solid var(--orange);
   border-radius: var(--radius-md);
   padding: 18px 16px;
